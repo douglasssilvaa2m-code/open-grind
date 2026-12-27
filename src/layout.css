@@ -54,6 +54,38 @@
 	--safe-area-right: 0px;
 }
 
+/* Modo escuro: acompanha o tema do aparelho (classe definida em app.html). */
+:root.dark {
+	--background: oklch(0.145 0 0);
+	--foreground: oklch(0.985 0 0);
+	--card: oklch(0.205 0 0);
+	--card-foreground: oklch(0.985 0 0);
+	--popover: oklch(0.205 0 0);
+	--popover-foreground: oklch(0.985 0 0);
+	--primary: #e8834a;
+	--primary-foreground: #1e1206;
+	--secondary: oklch(0.274 0.006 286.033);
+	--secondary-foreground: oklch(0.985 0 0);
+	--muted: oklch(0.269 0 0);
+	--muted-foreground: oklch(0.708 0 0);
+	--accent: #e8834a;
+	--accent-foreground: #1e1206;
+	--destructive: oklch(0.704 0.191 22.216);
+	--border: oklch(1 0 0 / 10%);
+	--input: oklch(1 0 0 / 15%);
+	--ring: oklch(0.556 0 0);
+	--sidebar: oklch(0.205 0 0);
+	--sidebar-foreground: oklch(0.985 0 0);
+	--sidebar-primary: #e8834a;
+	--sidebar-primary-foreground: #1e1206;
+	--sidebar-accent: oklch(0.269 0 0);
+	--sidebar-accent-foreground: oklch(0.985 0 0);
+	--sidebar-border: oklch(1 0 0 / 10%);
+	--sidebar-ring: oklch(0.556 0 0);
+	--message-bubble-in: oklch(0.7882 0.1455 228.36);
+	--message-bubble-out: #f0a36f;
+}
+
 @theme inline {
 	--font-sans: "IBM Plex Sans Variable", sans-serif;
 	--font-heading: "IBM Plex Sans Variable", sans-serif;

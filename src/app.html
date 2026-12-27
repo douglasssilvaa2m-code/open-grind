@@ -14,6 +14,11 @@
 				background-color: var(--background);
 			}
 
+			:root.dark {
+				color-scheme: dark;
+				--background: oklch(0.145 0 0);
+			}
+
 			#webview-too-old {
 				display: none;
 			}
@@ -87,6 +92,19 @@
 				root.classList.add(
 					"plat-" + (window.__OPEN_GRIND_PLATFORM || "unknown"),
 				);
+			})();
+		</script>
+		<script>
+			(function () {
+				var query = window.matchMedia("(prefers-color-scheme: dark)");
+				var apply = function () {
+					document.documentElement.classList.toggle(
+						"dark",
+						query.matches,
+					);
+				};
+				apply();
+				query.addEventListener("change", apply);
 			})();
 		</script>
 		<script>

@@ -1,5 +1,6 @@
 package org.opengrind
 
+import android.content.res.Configuration
 import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent
@@ -113,6 +114,20 @@ class AppActivity : TauriActivity() {
 		}
 	}
 	
+	private fun applySystemBarAppearance(configuration: Configuration) {
+		val night = (configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK) ==
+			Configuration.UI_MODE_NIGHT_YES
+		WindowInsetsControllerCompat(window, window.decorView).apply {
+			isAppearanceLightStatusBars = !night
+			isAppearanceLightNavigationBars = !night
+		}
+	}
+
+	override fun onConfigurationChanged(newConfig: Configuration) {
+		super.onConfigurationChanged(newConfig)
+		applySystemBarAppearance(newConfig)
+	}
+
 	override fun onCreate(savedInstanceState: Bundle?) {
 		enableEdgeToEdge()
 		pendingWebViewWarning = WebViewSupport.current(
@@ -127,10 +142,7 @@ class AppActivity : TauriActivity() {
 
 		onBackPressedDispatcher.addCallback(this, backGestureCallback)
 
-		WindowInsetsControllerCompat(window, window.decorView).apply {
-			isAppearanceLightStatusBars = true
-			isAppearanceLightNavigationBars = true
-		}
+		applySystemBarAppearance(resources.configuration)
 		
 		ViewCompat.setOnApplyWindowInsetsListener(findViewById<View>(android.R.id.content)) { view, insets ->
 			val bars = insets.getInsets(
