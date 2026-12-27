@@ -287,5 +287,24 @@
 			"locateFailed": "Impossible de récupérer votre position actuelle",
 			"autoUpdateFailed": "Impossible de mettre à jour votre position automatiquement"
 		}
+	},
+	"select": {
+		"start": "Sélectionner",
+		"cancel": "Annuler",
+		"count_one": "Sélection : {{count}}",
+		"count_many": "Sélection : {{count}}",
+		"count_other": "Sélection : {{count}}",
+		"block": "Bloquer",
+		"confirm_one": "Bloquer les profils sélectionnés ? Total : {{count}}",
+		"confirm_many": "Bloquer les profils sélectionnés ? Total : {{count}}",
+		"confirm_other": "Bloquer les profils sélectionnés ? Total : {{count}}",
+		"yes": "Oui, bloquer",
+		"progress": "Blocage {{done}} sur {{total}}",
+		"stop": "Arrêter",
+		"failed": "Le blocage s’est arrêté après une erreur",
+		"limit_one": "Limite de {{count}} à la fois",
+		"limit_many": "Limite de {{count}} à la fois",
+		"limit_other": "Limite de {{count}} à la fois",
+		"selected": "Sélectionné"
 	}
 }
