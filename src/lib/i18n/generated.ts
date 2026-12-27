@@ -211,6 +211,17 @@ export interface Messages {
 	"browse.rightNow.timeLeft.hoursMinutes": { hours: string; minutes: string };
 	"browse.rightNow.timeLeft.minutes": { minutes: string };
 	"browse.rightNow.timeLeft.seconds": { seconds: string };
+	"browse.select.block": undefined;
+	"browse.select.cancel": undefined;
+	"browse.select.confirm": { count: number };
+	"browse.select.count": { count: number };
+	"browse.select.failed": undefined;
+	"browse.select.limit": { count: number };
+	"browse.select.progress": { done: string; total: string };
+	"browse.select.selected": undefined;
+	"browse.select.start": undefined;
+	"browse.select.stop": undefined;
+	"browse.select.yes": undefined;
 	"chat.composer.a11y.send": undefined;
 	"chat.composer.attachments.a11y.add": undefined;
 	"chat.composer.attachments.a11y.title": undefined;
@@ -1504,6 +1515,7 @@ export interface RichMessages {
 	"browse.rightNow.timeLeft.hoursMinutes": { hours: "placeholder"; minutes: "placeholder" };
 	"browse.rightNow.timeLeft.minutes": { minutes: "placeholder" };
 	"browse.rightNow.timeLeft.seconds": { seconds: "placeholder" };
+	"browse.select.progress": { done: "placeholder"; total: "placeholder" };
 	"chat.conversations.empty.description": { gridLink: "tag" };
 	"chat.conversations.row.draft": { draft: "placeholder"; draftPrefix: "tag" };
 	"chat.message.contextMenu.doubleTapToReact": { fireIcon: "tag" };

@@ -282,5 +282,21 @@
 			"locateFailed": "Couldn’t get your current location",
 			"autoUpdateFailed": "Couldn’t update your location automatically"
 		}
+	},
+	"select": {
+		"start": "Select",
+		"cancel": "Cancel",
+		"count_one": "Selected: {{count}}",
+		"count_other": "Selected: {{count}}",
+		"block": "Block",
+		"confirm_one": "Block the selected profiles? Selected: {{count}}",
+		"confirm_other": "Block the selected profiles? Selected: {{count}}",
+		"yes": "Yes, block",
+		"progress": "Blocking {{done}} of {{total}}",
+		"stop": "Stop",
+		"failed": "Blocking stopped after an error",
+		"limit_one": "Limit of {{count}} per batch",
+		"limit_other": "Limit of {{count}} per batch",
+		"selected": "Selected"
 	}
 }

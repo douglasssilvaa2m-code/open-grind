@@ -2,6 +2,8 @@
 	import { goto } from "$app/navigation";
 	import type { HTMLAnchorAttributes } from "svelte/elements";
 
+	import { selection } from "#lib/grid/selection.svelte.ts";
+	import { t } from "#lib/i18n/index.ts";
 	import ProfileMiniCard from "#lib/components/profile/ProfileMiniCard.svelte";
 	import { isPlainClick } from "#lib/util/plain-click.ts";
 	import type { RightNowStatus } from "#lib/model/right-now/index.ts";
@@ -36,11 +38,15 @@
 	function openInPager(event: MouseEvent) {
 		if (!isPlainClick(event)) return;
 		event.preventDefault();
+		if (selection.active) {
+			selection.toggle(id);
+			return;
+		}
 		void goto(`/profile/${id}`, { state: { profileOrigin: "browse" } });
 	}
 </script>
 
-<a href="/profile/{id}" onclick={openInPager} class="overflow-hidden" {...rest}>
+<a href="/profile/{id}" onclick={openInPager} class={["relative overflow-hidden", { "ring-primary ring-4 ring-inset": selection.ids.has(id) }]} {...rest}>
 	<ProfileMiniCard
 		mediaHash={medias?.[0]?.mediaHash ?? null}
 		{displayName}
@@ -53,4 +59,10 @@
 		{hadRecentChat}
 		{rightNow}
 	/>
+	{#if selection.active && selection.ids.has(id)}
+		<span class="bg-primary text-primary-foreground absolute top-2 right-2 flex size-7 items-center justify-center rounded-full font-bold">
+			<span aria-hidden="true">✓</span>
+			<span class="sr-only">{t("browse.select.selected")}</span>
+		</span>
+	{/if}
 </a>

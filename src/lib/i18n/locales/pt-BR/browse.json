@@ -288,5 +288,24 @@
 			"locateFailed": "Não foi possível obter sua localização atual",
 			"autoUpdateFailed": "Não foi possível atualizar sua localização automaticamente"
 		}
+	},
+	"select": {
+		"start": "Selecionar",
+		"cancel": "Cancelar",
+		"count_one": "Selecionados: {{count}}",
+		"count_many": "Selecionados: {{count}}",
+		"count_other": "Selecionados: {{count}}",
+		"block": "Bloquear",
+		"confirm_one": "Bloquear os perfis selecionados? Total: {{count}}",
+		"confirm_many": "Bloquear os perfis selecionados? Total: {{count}}",
+		"confirm_other": "Bloquear os perfis selecionados? Total: {{count}}",
+		"yes": "Sim, bloquear",
+		"progress": "Bloqueando {{done}} de {{total}}",
+		"stop": "Parar",
+		"failed": "O bloqueio parou por causa de um erro",
+		"limit_one": "Limite de {{count}} por vez",
+		"limit_many": "Limite de {{count}} por vez",
+		"limit_other": "Limite de {{count}} por vez",
+		"selected": "Selecionado"
 	}
 }

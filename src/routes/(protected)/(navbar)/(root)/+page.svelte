@@ -9,6 +9,7 @@
 	import { restoreScrollOnce } from "#lib/util/scroll-restore.svelte.ts";
 	import { revealedGridScrollTop, revealInGhostGrid } from "./grid-reveal";
 	import Grid from "./Grid.svelte";
+	import SelectionBar from "./SelectionBar.svelte";
 	import TopBar from "./top-bar/TopBar.svelte";
 
 	let gridContainer: HTMLElement | null = $state(null);
@@ -81,6 +82,7 @@
 					<Grid bind:this={grid} {geohash} />
 				</div>
 			</div>
+			<SelectionBar />
 			<ScrollToTopButton
 				container={gridContainer}
 				class="bottom-nav-clear"

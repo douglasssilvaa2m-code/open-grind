@@ -128,8 +128,8 @@ class AppActivity : TauriActivity() {
 		onBackPressedDispatcher.addCallback(this, backGestureCallback)
 
 		WindowInsetsControllerCompat(window, window.decorView).apply {
-			isAppearanceLightStatusBars = false
-			isAppearanceLightNavigationBars = false
+			isAppearanceLightStatusBars = true
+			isAppearanceLightNavigationBars = true
 		}
 		
 		ViewCompat.setOnApplyWindowInsetsListener(findViewById<View>(android.R.id.content)) { view, insets ->
