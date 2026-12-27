@@ -1,1 +1,178 @@
-{}
+{
+	"errorCopy": {
+		"copied": "Copiado",
+		"errors": {
+			"copyFailed": "Não foi possível copiar"
+		}
+	},
+	"copyErrorConfirm": {
+		"a11y": {
+			"preview": "Detalhes do erro"
+		},
+		"title": "Copiar detalhes do erro?",
+		"warning": "Cuidado com o que você compartilha na internet!",
+		"description": "Os detalhes do erro podem conter seus dados pessoais. Só copie sem ocultar os dados se um desenvolvedor pedir.",
+		"redact": "Ocultar dados pessoais (recomendado)",
+		"copy": "Copiar"
+	},
+	"apiError": {
+		"connect": "Não foi possível conectar ao Grindr",
+		"http": "Não foi possível obter resposta do Grindr",
+		"requestBlocked": "O Grindr está bloqueando suas solicitações",
+		"networkBlocked": "Algo está bloqueando suas solicitações ao Grindr",
+		"sessionStale": "Não foi possível renovar sua sessão",
+		"outOfReach": "Este perfil está longe demais para uma conta grátis do Grindr"
+	},
+	"apiErrorDisplay": {
+		"retryableFailure": "O Grindr teve um problema"
+	},
+	"appError": {
+		"connectionFailed": "Não foi possível conectar ao Grindr. Verifique sua internet e tente de novo.",
+		"rateLimited": "Muitas solicitações. Espere um momento e tente de novo.",
+		"notSignedIn": "Você saiu da conta",
+		"contentTooLarge": "Maior que o limite de envio",
+		"overLimit": "Maior que o limite de {{limit}}",
+		"unknown": "Algo deu errado",
+		"withCode": "Erro {{code}}: {{detail}}",
+		"webPage": "O servidor retornou uma página da web em vez de dados",
+		"titledWebPage": "O servidor retornou uma página da web: “{{title}}”"
+	},
+	"requestBlocked": {
+		"cloudflare": {
+			"title": "O Grindr está bloqueando suas solicitações",
+			"description": "O Cloudflare que protege a API do Grindr está bloqueando suas solicitações por atividade suspeita.",
+			"advice": "Você também pode trocar os parâmetros do aparelho com o botão abaixo.",
+			"knownIssue": "Este é um <knownIssueLink>problema conhecido</knownIssueLink>."
+		},
+		"network": {
+			"title": "Algo está bloqueando suas solicitações ao Grindr",
+			"description": "Uma VPN, filtro de DNS, portal de acesso ou rede da escola ou do trabalho pode estar respondendo no lugar do Grindr, ou um servidor na frente da API do Grindr está recusando suas solicitações.",
+			"advice": "Se não, mude de rede ou troque os parâmetros do aparelho com o botão abaixo."
+		},
+		"vpnHint": "Se você usa VPN, tente desativar.",
+		"dontShowAgain": "Não mostrar de novo nesta sessão",
+		"rotate": "Trocar parâmetros do aparelho",
+		"rotated": "Parâmetros do aparelho trocados"
+	},
+	"sessionError": {
+		"rateLimited": {
+			"title": "Muitas solicitações",
+			"description": "O Grindr está limitando as solicitações, então sua sessão não foi renovada. Espere um momento e tente de novo."
+		},
+		"refused": {
+			"title": "O Grindr recusou sua sessão",
+			"description": "O Grindr não quis renovar sua sessão. Tente de novo e, se continuar acontecendo, copie os detalhes do erro e relate."
+		},
+		"unreachable": {
+			"title": "Sem conexão com o Grindr",
+			"description": "O Open Grind não conseguiu conectar ao Grindr para renovar sua sessão. Verifique sua internet e tente de novo. Se continuar acontecendo, copie os detalhes do erro e relate."
+		},
+		"detailAfterAttempts_one": "{{detail}} (após {{count}} tentativa)",
+		"detailAfterAttempts_many": "{{detail}} (após {{count}} tentativas)",
+		"detailAfterAttempts_other": "{{detail}} (após {{count}} tentativas)",
+		"expired": "Sua sessão expirou. Entre de novo.",
+		"dismiss": "Dispensar",
+		"errors": {
+			"tryAgainFailed": "Ainda não é possível renovar sua sessão"
+		}
+	},
+	"sessionRecovery": {
+		"retrying": "Não foi possível renovar sua sessão. Tentando de novo…"
+	},
+	"accountStatus": {
+		"banned": {
+			"title": "Conta banida",
+			"description": "O Grindr baniu esta conta.",
+			"descriptionWithReason": "O Grindr baniu esta conta ({{reason}})."
+		},
+		"suspended": {
+			"title": "Conta suspensa",
+			"description": "O Grindr suspendeu esta conta.",
+			"descriptionWithReason": "O Grindr suspendeu esta conta ({{reason}}).",
+			"descriptionUntil": "O Grindr suspendeu esta conta até {{date}}, {{time}}.",
+			"descriptionWithReasonUntil": "O Grindr suspendeu esta conta ({{reason}}) até {{date}}, {{time}}."
+		},
+		"banReason": {
+			"underageAccess": "Acesso por menor de idade",
+			"underageImpersonation": "Fingir ser menor de idade",
+			"childEndangerment": "Proteção e risco a crianças",
+			"unwantedMessaging": "Mensagens repetidas ou indesejadas",
+			"profileSpam": "Spam e propaganda no perfil",
+			"phishingAndFraud": "Phishing, fraude e links nocivos",
+			"botActivity": "Atividade automatizada/de bot",
+			"drugSales": "Venda e distribuição de drogas",
+			"frequentDrugSolicitation": "Solicitação frequente de drogas",
+			"occasionalDrugSolicitation": "Solicitação ocasional de drogas",
+			"drugPromotion": "Promoção ou apologia de drogas",
+			"nonIllicitSubstances": "Menções casuais a substâncias e símbolos legais ou não ilícitos",
+			"paidSexualServices": "Serviços sexuais pagos",
+			"mildSolicitation": "Solicitação leve e ofertas casuais",
+			"saleOfSexualContent": "Venda de conteúdo sexualmente explícito",
+			"mildInsults": "Insultos leves e desrespeito",
+			"bullying": "Bullying direcionado e abuso repetido",
+			"hateSpeech": "Discurso de ódio e conteúdo ofensivo",
+			"blackmailAndThreats": "Chantagem, extorsão e ameaças diretas",
+			"privacyViolations": "Violação de privacidade e doxxing",
+			"impersonation": "Falsidade ideológica e uso indevido de identidade",
+			"consentViolations": "Violação de consentimento",
+			"offlineIncidents": "Incidentes graves fora do app",
+			"generalAdvertising": "Propaganda e solicitação em geral",
+			"businessSolicitation": "Solicitação comercial",
+			"transactionalServices": "Serviços transacionais",
+			"scamsAndPromotions": "Golpes e promoções fraudulentas",
+			"drugSeeking": "Procura por drogas",
+			"drugFacilitation": "Facilitação de drogas",
+			"nonConsensualIntimateImagery": "Imagens íntimas sem consentimento",
+			"sextortion": "Sextorsão"
+		},
+		"networkBlocked": {
+			"title": "Rede bloqueada",
+			"description": "Esta rede foi bloqueada pelo Grindr. Troque de rede ou desative sua VPN e entre de novo."
+		},
+		"securityCheck": {
+			"title": "Falha na verificação de segurança",
+			"description": "Não foi possível passar na verificação de segurança do Grindr. Saia e tente de novo."
+		},
+		"ageRestricted": {
+			"title": "Restrição de idade",
+			"description": "O Grindr exige que sua conta passe por uma verificação de idade. Faça a verificação no app oficial e entre de novo.",
+			"verifyAge": "Verificar idade"
+		},
+		"ageVerification": {
+			"title": "Verificação de idade obrigatória",
+			"description": "O Grindr exige que você verifique sua idade antes de continuar. Faça isso no app oficial do Grindr e entre de novo. O Open Grind não contorna a verificação de idade."
+		},
+		"restricted": {
+			"title": "Conta restrita",
+			"description": "Sua conta está restrita no momento e não pode ser usada. Veja os detalhes no app oficial do Grindr."
+		},
+		"unsupportedVersion": {
+			"title": "Atualize o Open Grind",
+			"description": "O Grindr não aceita mais esta versão do Open Grind.",
+			"checkForUpdates": "Buscar atualizações"
+		},
+		"phoneVerification": {
+			"title": "Verificação de telefone obrigatória",
+			"description": "Verifique seu número no app oficial do Grindr e entre de novo."
+		},
+		"copyDetails": "Copiar detalhes",
+		"appeal": "Recorrer",
+		"ok": "OK"
+	},
+	"storageNotice": {
+		"unavailable": "Este aparelho não consegue manter você conectado. Você vai sair da conta quando o app fechar.",
+		"keyringUnusable": "Não é possível usar o chaveiro do sistema. Seu login fica em um arquivo simples que só a sua conta de usuário do sistema pode ler."
+	},
+	"entitlementBypass": {
+		"title": "Recurso pago",
+		"explanation": "O Open Grind pode tentar contornar isso falsificando por um instante sua localização para Honduras. <bypassGuideLink>Saiba mais</bypassGuideLink>.",
+		"bypass": "Contornar",
+		"needsLocation": "Defina sua localização antes de usar este contorno",
+		"errors": {
+			"bypassFailed": "Não foi possível contornar este recurso pago"
+		}
+	},
+	"autoLocationToast": {
+		"message": "Sua localização agora é atualizada automaticamente por GPS. Desative no menu {{menuIcon}}."
+	}
+}

@@ -1,1 +1,56 @@
-{}
+{
+	"commandCenter": {
+		"placeholder": "Digite um comando…",
+		"empty": "Comando desconhecido",
+		"a11y": {
+			"list": "Sugestões…"
+		},
+		"suggestions": {
+			"heading": "Sugestões",
+			"openProfileById": "Comece com {{prefix}} para abrir um perfil pelo ID",
+			"filterGrid": "Comece com {{prefix}} para filtrar o Grid",
+			"quickGoTo": "Comece com {{prefix}} para ir rápido até",
+			"setLocationByGeohash": "Comece com {{prefix}} para definir o local por geohash"
+		}
+	},
+	"trigger": {
+		"controlKey": "Ctrl"
+	},
+	"filterGrid": {
+		"heading": "Filtrar Grid…",
+		"hint": "Digite uma consulta do Grid, ex.: {{example}}",
+		"applyHint_one": "Aperte Enter para aplicar {{count}} filtro",
+		"applyHint_many": "Aperte Enter para aplicar {{count}} filtros",
+		"applyHint_other": "Aperte Enter para aplicar {{count}} filtros",
+		"fixHint": "Corrija os filtros destacados para aplicar",
+		"yes": "Sim",
+		"no": "Não",
+		"errors": {
+			"unknownFilter": "Filtro desconhecido",
+			"expectedBoolean": "Esperado {{trueValue}} ou {{falseValue}}",
+			"notANumber": "Não é um número",
+			"outOfRange": "Deve estar entre {{min}} e {{max}}",
+			"rangeSyntax": "Use mín-máx, ex.: {{example}}",
+			"noValues": "Sem valores",
+			"unknownValue": "Valor desconhecido “{{value}}”",
+			"invalidGenderId": "ID de gênero inválido “{{value}}”",
+			"applyFailed": "Não foi possível aplicar os filtros"
+		}
+	},
+	"openProfileById": {
+		"heading": "Abrir perfil pelo ID…",
+		"hint": "Digite o ID do perfil para buscar"
+	},
+	"quickGoTo": {
+		"heading": "Ir rápido para…"
+	},
+	"setLocationByGeohash": {
+		"heading": "Definir local por geohash…",
+		"copyCurrent": "Copiar local selecionado: {{geohash}}",
+		"copied": "Local copiado",
+		"hint": "Digite o geohash de {{length}} caracteres para definir seu local",
+		"errors": {
+			"copyFailed": "Não foi possível copiar o local"
+		}
+	}
+}

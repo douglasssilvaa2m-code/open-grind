@@ -1,1 +1,226 @@
-{}
+{
+	"lightbox": {
+		"a11y": {
+			"label": "Visualizador de mídia"
+		},
+		"zoom": "Zoom",
+		"previous": "Anterior",
+		"next": "Próximo",
+		"errors": {
+			"loadFailed": "Não foi possível carregar a mídia",
+			"playFailed": "Este sistema não consegue reproduzir este vídeo.",
+			"decoderMissing": "Para reproduzir este vídeo, é preciso um decodificador H.264, que não está instalado neste sistema. <codecsGuideLink>Como instalar codecs de vídeo</codecsGuideLink>"
+		},
+		"reply": {
+			"placeholder": "Escreva uma resposta…",
+			"a11y": {
+				"send": "Enviar resposta",
+				"react": "Reagir ao item do álbum com fogo",
+				"albumItem": "Responder ao item do álbum",
+				"profilePhoto": "Responder à foto de perfil"
+			}
+		}
+	},
+	"album": {
+		"noPlaysLeft": "Sem reproduções restantes",
+		"untitled": "Álbum sem título",
+		"itemCount_one": "{{count}} item",
+		"itemCount_many": "{{count}} itens",
+		"itemCount_other": "{{count}} itens",
+		"tile": {
+			"shared": "Compartilhado",
+			"a11y": {
+				"containsVideo": "Contém vídeo",
+				"cantBeShared": "Não pode ser compartilhado"
+			}
+		},
+		"preview": {
+			"errors": {
+				"loadFailed": "Não foi possível carregar o álbum",
+				"openFailed": "Não foi possível abrir o álbum"
+			},
+			"a11y": {
+				"open": "Abrir álbum"
+			}
+		}
+	},
+	"matureContent": {
+		"label": "18+",
+		"show": "Mostrar",
+		"a11y": {
+			"show": "Mostrar conteúdo adulto"
+		}
+	},
+	"sheet": {
+		"tile": {
+			"a11y": {
+				"photo": "Foto {{position}}",
+				"video": "Vídeo {{position}}"
+			}
+		},
+		"a11y": {
+			"collapse": "Recolher painel",
+			"expand": "Expandir painel"
+		},
+		"tileMenu": {
+			"deletePermanently": "Apagar para sempre",
+			"a11y": {
+				"photoOptions": "Opções da foto",
+				"videoOptions": "Opções do vídeo",
+				"trigger": {
+					"photo": "Opções da foto {{position}}",
+					"video": "Opções do vídeo {{position}}"
+				}
+			}
+		},
+		"deleteDialog": {
+			"photoTitle": "Apagar esta foto?",
+			"videoTitle": "Apagar este vídeo?",
+			"description": "Será apagado dos seus envios. Não dá para desfazer."
+		},
+		"errors": {
+			"deletePhotoFailed": "Não foi possível apagar a foto",
+			"deleteVideoFailed": "Não foi possível apagar o vídeo"
+		},
+		"previousUploads": {
+			"title": "Envios anteriores",
+			"empty": {
+				"title": "Nenhum envio anterior"
+			}
+		}
+	},
+	"grid": {
+		"a11y": {
+			"maxSelected_one": "Máximo de {{count}} selecionado",
+			"maxSelected_many": "Máximo de {{count}} selecionados",
+			"maxSelected_other": "Máximo de {{count}} selecionados"
+		}
+	},
+	"videoPlayer": {
+		"a11y": {
+			"play": "Reproduzir",
+			"pause": "Pausar",
+			"mute": "Desativar som",
+			"unmute": "Ativar som"
+		}
+	},
+	"videoScrubber": {
+		"a11y": {
+			"seek": "Avançar ou voltar"
+		}
+	},
+	"picker": {
+		"filters": {
+			"image": "Imagens",
+			"video": "Vídeos",
+			"media": "Mídia"
+		}
+	},
+	"albums": {
+		"add": "Adicionar álbum",
+		"new": {
+			"empty": {
+				"title": "Adicione uma foto para começar seu álbum",
+				"description": "O álbum é criado quando você adiciona a primeira foto ou vídeo."
+			},
+			"dropToStart": "Solte para começar um álbum",
+			"errors": {
+				"albumLimit": "Você não pode criar mais álbuns",
+				"createFailed": "Não foi possível criar o álbum"
+			}
+		},
+		"editor": {
+			"header": {
+				"sharedWith": "Compartilhado com",
+				"updated": "Atualizado {{date}}",
+				"mediaUsage": "{{photos}}/{{maxPhotos}} fotos, {{videos}}/{{maxVideos}} vídeos",
+				"a11y": {
+					"preview": "Ver prévia do álbum"
+				}
+			},
+			"name": {
+				"label": "Nome do álbum",
+				"hint": "Só você vê o nome do álbum"
+			},
+			"menu": {
+				"delete": "Apagar álbum",
+				"deleted": "Seu álbum foi apagado",
+				"confirm": {
+					"title": "Apagar álbum?",
+					"description": "Este álbum e tudo que está nele serão apagados, e quem recebeu o compartilhamento perderá o acesso. Não dá para desfazer."
+				},
+				"errors": {
+					"deleteFailed": "Não foi possível apagar o álbum"
+				},
+				"a11y": {
+					"trigger": "Menu do álbum"
+				}
+			},
+			"content": {
+				"addMedia": "Adicionar fotos ou vídeos",
+				"addToAlbum": "Adicionar ao álbum",
+				"dropToAdd": "Solte para adicionar ao álbum",
+				"empty": {
+					"title": "Nenhuma mídia ainda",
+					"description": "As fotos e os vídeos que você adicionar aparecem aqui."
+				},
+				"a11y": {
+					"uploadingPhoto": "Enviando foto",
+					"uploadingVideo": "Enviando vídeo",
+					"photoSlot": "Foto do álbum na posição {{slot}}",
+					"videoSlot": "Vídeo do álbum na posição {{slot}}",
+					"photoSlotProcessing": "Foto do álbum na posição {{slot}}, processando",
+					"videoSlotProcessing": "Vídeo do álbum na posição {{slot}}, processando",
+					"removePhotoSlot": "Remover foto do álbum na posição {{slot}}",
+					"removeVideoSlot": "Remover vídeo do álbum na posição {{slot}}",
+					"keepPhotoSlot": "Manter foto do álbum na posição {{slot}}",
+					"keepVideoSlot": "Manter vídeo do álbum na posição {{slot}}"
+				}
+			},
+			"saved": "Álbum atualizado",
+			"errors": {
+				"stillProcessing": "Este vídeo ainda está sendo processado. Tente remover de novo daqui a pouco.",
+				"saveFailed": "Não foi possível salvar as alterações do álbum"
+			},
+			"a11y": {
+				"markedForRemoval_one": "{{count}} item marcado para remoção",
+				"markedForRemoval_many": "{{count}} itens marcados para remoção",
+				"markedForRemoval_other": "{{count}} itens marcados para remoção"
+			}
+		},
+		"sharedWith": {
+			"title": "Compartilhado com",
+			"empty": {
+				"title": "Ainda não compartilhado",
+				"description": "As pessoas com quem você compartilhar este álbum aparecem aqui."
+			},
+			"a11y": {
+				"sharing": "Compartilhamento"
+			}
+		},
+		"uploads": {
+			"addedReopen": "Adicionado. Reabra o álbum para ver.",
+			"errors": {
+				"albumFull": "O álbum está cheio. Remova algo para adicionar mais.",
+				"videoLimit_one": "Você pode ter {{count}} vídeo no álbum. Remova um para adicionar outro.",
+				"videoLimit_many": "Você pode ter {{count}} vídeos no álbum. Remova um para adicionar outro.",
+				"videoLimit_other": "Você pode ter {{count}} vídeos no álbum. Remova um para adicionar outro.",
+				"leftOut_one": "{{count}} ficou de fora, o álbum está cheio",
+				"leftOut_many": "{{count}} ficaram de fora, o álbum está cheio",
+				"leftOut_other": "{{count}} ficaram de fora, o álbum está cheio",
+				"addFailed": "Não foi possível adicionar ao álbum",
+				"photosFull_one": "Este álbum já tem {{count}} foto",
+				"photosFull_many": "Este álbum já tem {{count}} fotos",
+				"photosFull_other": "Este álbum já tem {{count}} fotos",
+				"videosFull_one": "Este álbum já tem {{count}} vídeo",
+				"videosFull_many": "Este álbum já tem {{count}} vídeos",
+				"videosFull_other": "Este álbum já tem {{count}} vídeos",
+				"addPhotoFailed": "Não foi possível adicionar a foto",
+				"addVideoFailed": "Não foi possível adicionar o vídeo"
+			}
+		}
+	},
+	"uploads": {
+		"notification": "Enviando mídia…"
+	}
+}

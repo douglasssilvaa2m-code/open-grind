@@ -30,6 +30,21 @@
 			"push_body_video": "Vous a envoyé une vidéo",
 			"push_someone": "Quelqu’un"
 		},
+		"pt-BR": {
+			"PUSH_FALLBACK": "Nova notificação",
+			"push_body_album": "Compartilhou um álbum",
+			"push_body_album_reaction": "Reagiu ao seu álbum",
+			"push_body_audio": "Enviou um áudio para você",
+			"push_body_expiring_image": "Enviou uma imagem temporária para você",
+			"push_body_gaymoji": "Enviou um Gaymoji para você",
+			"push_body_gif": "Enviou um GIF para você",
+			"push_body_location": "Enviou a localização para você",
+			"push_body_message": "Enviou uma mensagem para você",
+			"push_body_picture": "Enviou uma imagem para você",
+			"push_body_tap": "Mandou um tap para você",
+			"push_body_video": "Enviou um vídeo para você",
+			"push_someone": "Alguém"
+		},
 		"ru": {
 			"PUSH_FALLBACK": "Новое уведомление",
 			"push_body_album": "Поделился альбомом",

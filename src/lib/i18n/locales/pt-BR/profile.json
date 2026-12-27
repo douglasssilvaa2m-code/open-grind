@@ -1,1 +1,377 @@
-{}
+{
+	"fields": {
+		"lastTested": "Último teste",
+		"imInto": "Curto",
+		"lookingFor": "Procurando",
+		"meetAt": "Onde encontrar",
+		"acceptNsfwPics": "Fotos NSFW?",
+		"hivStatus": "Status de HIV",
+		"vaccinatedFor": "Vacinas",
+		"pronouns": {
+			"errors": {
+				"loadFailed": "Não foi possível carregar os pronomes"
+			}
+		}
+	},
+	"sexualPosition": {
+		"top": "Ativo",
+		"bottom": "Passivo",
+		"versatile": "Versátil",
+		"versBottom": "Versátil passivo",
+		"versTop": "Versátil ativo",
+		"side": "Side"
+	},
+	"lookingFor": {
+		"chat": "Bate-papo",
+		"dates": "Encontros",
+		"friends": "Amizade",
+		"networking": "Networking",
+		"relationship": "Relacionamento",
+		"hookups": "Sexo casual",
+		"afterLabel": {
+			"chat": "Bate-papo",
+			"dates": "Encontros",
+			"friends": "Amizade",
+			"networking": "Networking",
+			"relationship": "Relacionamento",
+			"hookups": "Sexo casual"
+		}
+	},
+	"acceptNsfwPics": {
+		"never": "Nunca",
+		"notAtFirst": "Não de início",
+		"yesPlease": "Sim, por favor"
+	},
+	"relationshipStatus": {
+		"single": "Solteiro",
+		"dating": "Ficando",
+		"exclusive": "Exclusivo",
+		"committed": "Comprometido",
+		"partnered": "Com parceiro",
+		"engaged": "Noivo",
+		"married": "Casado",
+		"openRelationship": "Relacionamento aberto"
+	},
+	"bodyType": {
+		"toned": "Definido",
+		"average": "Médio",
+		"large": "Grande",
+		"muscular": "Musculoso",
+		"slim": "Magro",
+		"stocky": "Parrudo"
+	},
+	"tribe": {
+		"bear": "Urso",
+		"cleanCut": "Arrumadinho",
+		"daddy": "Daddy",
+		"discreet": "Discreto",
+		"geek": "Geek",
+		"jock": "Atlético",
+		"leather": "Couro",
+		"otter": "Lontra",
+		"poz": "Poz",
+		"rugged": "Rústico",
+		"trans": "Trans",
+		"twink": "Twink",
+		"sober": "Sóbrio",
+		"afterLabel": {
+			"bear": "Urso",
+			"cleanCut": "Arrumadinho",
+			"daddy": "Daddy",
+			"discreet": "Discreto",
+			"geek": "Geek",
+			"jock": "Atlético",
+			"leather": "Couro",
+			"otter": "Lontra",
+			"poz": "Poz",
+			"rugged": "Rústico",
+			"trans": "Trans",
+			"twink": "Twink",
+			"sober": "Sóbrio"
+		}
+	},
+	"meetAt": {
+		"myPlace": "Meu local",
+		"yourPlace": "Seu local",
+		"bar": "Bar",
+		"coffeeShop": "Cafeteria",
+		"restaurant": "Restaurante"
+	},
+	"ethnicity": {
+		"asian": "Asiático",
+		"black": "Negro",
+		"latino": "Latino",
+		"middleEastern": "Do Oriente Médio",
+		"mixed": "Mestiço",
+		"nativeAmerican": "Indígena americano",
+		"white": "Branco",
+		"other": "Outro",
+		"southAsian": "Sul-asiático"
+	},
+	"hivStatus": {
+		"negative": "Negativo",
+		"negativeOnPrep": "Negativo, em PrEP",
+		"positive": "Positivo",
+		"positiveUndetectable": "Positivo, indetectável",
+		"preferToDiscuss": "Prefiro conversar"
+	},
+	"healthPractice": {
+		"condoms": "Camisinha",
+		"doxyPep": "Uso doxyPEP",
+		"prep": "Uso PrEP",
+		"hivUndetectable": "Sou HIV indetectável",
+		"preferToDiscuss": "Prefiro conversar",
+		"sober": "Sóbrio",
+		"drugFree": "Sem drogas"
+	},
+	"vaccine": {
+		"covid19": "COVID-19",
+		"monkeypox": "Mpox",
+		"meningitis": "Meningite"
+	},
+	"tap": {
+		"a11y": {
+			"icon": {
+				"friendly": "Tap de biscoito",
+				"hot": "Tap de fogo",
+				"looking": "Tap de diabinho"
+			},
+			"send": {
+				"friendly": "Enviar um tap de biscoito",
+				"hot": "Enviar um tap de fogo",
+				"looking": "Enviar um tap de diabinho"
+			},
+			"sent": {
+				"friendly": "Tap de biscoito enviado",
+				"hot": "Tap de fogo enviado",
+				"looking": "Tap de diabinho enviado"
+			},
+			"chooseTap": "Escolher um tap",
+			"otherTapsHint": "Shift+F10 ou o próximo botão mostra os outros taps"
+		},
+		"errors": {
+			"sendFailed": "Não foi possível enviar o tap",
+			"dailyLimit": "Você pode mandar um tap para cada perfil uma vez a cada 24 horas"
+		}
+	},
+	"onlineStatus": {
+		"onlineNow": "Online agora",
+		"onlineNowVisiting": "Online agora. De passagem",
+		"visiting": "De passagem",
+		"lastOnline": "Online {{ago}}",
+		"offline": "Offline"
+	},
+	"newBadge": {
+		"label": "Novo",
+		"title": "Entrou há pouco tempo"
+	},
+	"favoriteStar": {
+		"a11y": {
+			"label": "Favorito"
+		}
+	},
+	"miniCard": {
+		"a11y": {
+			"chattedRecently": "Conversa recente",
+			"anonymous": "Perfil"
+		},
+		"unreadCount_one": "{{count}} <srOnly>mensagem não lida</srOnly>",
+		"unreadCount_many": "{{count}} <srOnly>mensagens não lidas</srOnly>",
+		"unreadCount_other": "{{count}} <srOnly>mensagens não lidas</srOnly>",
+		"cappedUnreadCount_one": "<cappedCount>{{count}}+</cappedCount> <srOnly>mensagens não lidas</srOnly>",
+		"cappedUnreadCount_many": "<cappedCount>{{count}}+</cappedCount> <srOnly>mensagens não lidas</srOnly>",
+		"cappedUnreadCount_other": "<cappedCount>{{count}}+</cappedCount> <srOnly>mensagens não lidas</srOnly>"
+	},
+	"item": {
+		"a11y": {
+			"profileLink": "Perfil de {{name}}"
+		}
+	},
+	"imageCarousel": {
+		"a11y": {
+			"photo": "Foto de perfil {{position}} de {{total}}"
+		},
+		"reply": {
+			"sent": "Mensagem enviada"
+		},
+		"locked": "Este perfil está longe demais para uma conta grátis do Grindr"
+	},
+	"backButton": {
+		"a11y": {
+			"navigation": "Voltar"
+		}
+	},
+	"bottomNav": {
+		"a11y": {
+			"navigation": "Chat e tap"
+		}
+	},
+	"topNav": {
+		"a11y": {
+			"navigation": "Ações do perfil"
+		},
+		"editProfile": "Editar perfil",
+		"favorite": {
+			"a11y": {
+				"add": "Adicionar aos favoritos",
+				"remove": "Remover dos favoritos"
+			},
+			"errors": {
+				"addFailed": "Não foi possível adicionar aos favoritos",
+				"removeFailed": "Não foi possível remover dos favoritos"
+			}
+		},
+		"actionsMenu": {
+			"a11y": {
+				"trigger": "Menu do perfil"
+			},
+			"copyId": "Copiar ID do perfil",
+			"idCopied": "ID do perfil {{id}} copiado",
+			"report": "Denunciar usuário",
+			"hide": "Ocultar usuário",
+			"block": "Bloquear usuário",
+			"errors": {
+				"copyIdFailed": "Não foi possível copiar o ID do perfil"
+			}
+		}
+	},
+	"page": {
+		"title": "Perfil",
+		"errors": {
+			"refreshFailed": "Não foi possível atualizar o perfil"
+		}
+	},
+	"creationEstimate": "Perfil criado por volta de {{date}}",
+	"visit": {
+		"errors": {
+			"recordFailed": "Não foi possível registrar sua visita a este perfil"
+		}
+	},
+	"viewability": {
+		"errors": {
+			"blockIgnored": "Não é possível bloquear este usuário. Tente ocultar."
+		}
+	},
+	"blocked": {
+		"byUs": "Você bloqueou este usuário",
+		"byThem": "Este usuário bloqueou você",
+		"unblock": "Desbloquear",
+		"bugHint": "Se você sabe que isso é um bug do app, <reportIssueLink>relate um problema</reportIssueLink>."
+	},
+	"hidden": {
+		"title": "Você ocultou este usuário",
+		"unhide": "Reexibir"
+	},
+	"favoriteNote": {
+		"add": "Adicionar nota",
+		"title": "Nota",
+		"a11y": {
+			"description": "Uma nota privada sobre este perfil. Só você vê."
+		},
+		"placeholder": "Nota sobre este perfil…",
+		"phoneNumber": {
+			"label": "Número de telefone",
+			"placeholder": "Opcional"
+		},
+		"saved": "Nota salva",
+		"deleted": "Nota apagada",
+		"errors": {
+			"saveFailed": "Não foi possível salvar a nota"
+		}
+	},
+	"report": {
+		"reason": {
+			"spam": "Spam",
+			"harassmentBullying": "Assédio ou bullying",
+			"hateDiscrimination": "Discurso de ódio/discriminação",
+			"nudityPornography": "Nudez ou pornografia",
+			"underage": "Menor de idade",
+			"impersonation": "Perfil falso de outra pessoa",
+			"illegalActivity": "Atividade ilegal",
+			"sexualSolicitation": "Solicitação sexual",
+			"seriousInPersonIncident": "Incidente grave presencial"
+		},
+		"location": {
+			"profilePhoto": "Foto de perfil",
+			"profileInformation": "Informações do perfil",
+			"chatMessage": "Mensagem no chat",
+			"album": "Álbum",
+			"rightNowPhoto": "Foto do Right Now",
+			"rightNowText": "Texto do Right Now"
+		},
+		"profile": {
+			"title": "Denunciar usuário",
+			"a11y": {
+				"description": "Envie ao Grindr uma denúncia sobre este usuário."
+			}
+		},
+		"message": {
+			"title": "Denunciar mensagens",
+			"a11y": {
+				"description": "Envie ao Grindr uma denúncia sobre as mensagens deste usuário."
+			}
+		},
+		"submitted": "Denúncia enviada",
+		"reviewed": "O Grindr vai analisar sua denúncia.",
+		"blockHint": "Você pode bloquear este usuário para não se verem mais.",
+		"done": "Concluir",
+		"a11y": {
+			"reason": "Motivo"
+		},
+		"whereItHappened": "Onde aconteceu",
+		"details": "Detalhes (opcional)",
+		"inPersonIncident": {
+			"note": "A equipe de segurança do Grindr trata incidentes presenciais graves pela central de ajuda. O formulário abre no seu navegador.",
+			"openHelpForm": "Abrir formulário de ajuda"
+		},
+		"submit": "Enviar denúncia",
+		"errors": {
+			"sendFailed": "Não foi possível enviar a denúncia"
+		},
+		"childSafety": {
+			"button": "Denunciar risco a criança",
+			"guide": {
+				"title": "Denunciar risco à segurança infantil",
+				"howTo": "Para denunciar um usuário, abra o perfil dele ou seu chat com ele e toque em “{{button}}”. A equipe de segurança do Grindr analisa todas as denúncias.",
+				"danger": "Se uma criança estiver em perigo imediato, procure a polícia ou os serviços de emergência da sua região.",
+				"contact": "Contato do Open Grind para segurança infantil:",
+				"standards": "Padrões de segurança infantil do Open Grind",
+				"a11y": {
+					"description": "Como denunciar um risco à segurança infantil no Open Grind."
+				}
+			}
+		},
+		"rightNowPost": {
+			"title": "Denunciar post",
+			"a11y": {
+				"description": "Envie ao Grindr uma denúncia sobre este post do Right Now."
+			},
+			"reviewed": "O Grindr vai analisar este post.",
+			"alreadyReported": "Já denunciado",
+			"awaitingModeration": "Aguardando moderação",
+			"awaitingModerationSince": "{{time}} · Aguardando moderação",
+			"errors": {
+				"checkFailed": "Não foi possível verificar se já existe uma denúncia"
+			}
+		}
+	},
+	"rightNow": {
+		"badge": {
+			"hosting": "Com local",
+			"rightNow": "Right Now"
+		},
+		"indicator": {
+			"hosting": "Right Now · Com local",
+			"active": "Right Now"
+		},
+		"post": {
+			"open": "Right Now",
+			"errors": {
+				"openFailed": "Não foi possível abrir o post do Right Now"
+			}
+		},
+		"viewer": {
+			"edit": "Editar post"
+		}
+	}
+}

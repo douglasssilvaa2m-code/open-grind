@@ -1,1 +1,136 @@
-{}
+{
+	"documentTitle": "{{page}} — Open Grind",
+	"error": {
+		"pageNotFound": "Página não encontrada",
+		"title": "Erro inesperado",
+		"description": "Algo deu errado ao carregar esta página.",
+		"goHome": "Ir para Navegar",
+		"reportIssue": "Relatar um problema"
+	},
+	"subpageScreen": {
+		"a11y": {
+			"navigation": "Página"
+		}
+	},
+	"backLink": {
+		"a11y": {
+			"label": "Voltar"
+		}
+	},
+	"saveChangesBar": {
+		"save": "Salvar alterações"
+	},
+	"discardChangesDialog": {
+		"title": "Descartar alterações?",
+		"description": "Você tem alterações não salvas.",
+		"keepEditing": "Continuar editando",
+		"discard": "Descartar"
+	},
+	"dataRefreshControl": {
+		"pullHint": "Puxe para atualizar",
+		"releaseHint": "Solte para atualizar",
+		"refreshButton": "Atualizar",
+		"a11y": {
+			"refreshing": "Atualizando",
+			"refreshed": "Atualizado"
+		}
+	},
+	"scrollToTopButton": {
+		"a11y": {
+			"label": "Voltar ao topo",
+			"labelWithText": "{{text}}, voltar ao topo"
+		}
+	},
+	"toaster": {
+		"a11y": {
+			"region": "Notificações",
+			"close": "Fechar notificação"
+		}
+	},
+	"navBar": {
+		"a11y": {
+			"navigation": "Principal",
+			"me": "Eu",
+			"sections": "Seções",
+			"newTaps": "Novos taps",
+			"unreadMessages": "Mensagens não lidas"
+		},
+		"tabs": {
+			"browse": "Navegar",
+			"rightNow": "Right Now",
+			"inbox": "Mensagens"
+		}
+	},
+	"notFound": {
+		"description": "A página que você procura não existe.",
+		"clippy": {
+			"lost": "Parece que você se perdeu um pouco.",
+			"offer": "Quer ajuda?",
+			"promise": "Não se preocupe, o Clippy nunca iria",
+			"never": {
+				"sellData": "Vender suas informações",
+				"ageVerification": "Adicionar verificação de idade por IA",
+				"exploitation": "Explorar queers em apuros"
+			},
+			"a11y": {
+				"image": "Clippy"
+			}
+		}
+	},
+	"onboarding": {
+		"title": "Boas-vindas",
+		"tagline": "Cliente não oficial do Grindr",
+		"description": "Multiplataforma, grátis, livre, sem anúncios, sem rastreadores, focado em privacidade e feito pela comunidade",
+		"addToAppsMenu": "Adicionar o Open Grind ao menu de apps",
+		"start": "Começar",
+		"errors": {
+			"finishSetupFailed": "Não foi possível concluir a configuração"
+		}
+	},
+	"webViewWarning": {
+		"title": "O Android WebView pode estar desatualizado",
+		"description": "O Open Grind pode não ser exibido corretamente em versões antigas do Android System WebView. Esta versão requer o WebView {{minimumVersion}} ou mais recente.",
+		"detected": "Provedor detectado: {{provider}} ({{version}})",
+		"unknownProvider": "Provedor desconhecido",
+		"unknownVersion": "Versão desconhecida",
+		"update": "Atualizar WebView",
+		"continue": "Continuar mesmo assim",
+		"desktop": {
+			"title": "O WebView pode estar desatualizado",
+			"webView2": {
+				"description": "O Open Grind precisa do Microsoft Edge WebView2 {{minimumVersion}} ou mais recente para ser exibido corretamente (encontrado: {{version}}).",
+				"update": "Atualize o WebView2 Runtime e reinicie o app."
+			},
+			"webKitGtk": {
+				"description": "O Open Grind precisa do WebKitGTK {{minimumVersion}} ou mais recente para ser exibido corretamente (encontrado: {{version}}).",
+				"update": "Atualize o webkit2gtk / sua distribuição e reinicie o app."
+			}
+		}
+	},
+	"predecessor": {
+		"title": "Encerre o Open Grind antigo",
+		"description": "Uma versão antiga do Open Grind ainda está aberta. Encerre-a e abra o Open Grind de novo.",
+		"quit": "Encerrar"
+	},
+	"menuBar": {
+		"about": "Sobre o Open Grind",
+		"services": "Serviços",
+		"hide": "Ocultar Open Grind",
+		"hideOthers": "Ocultar Outros",
+		"quit": "Encerrar Open Grind",
+		"file": "Arquivo",
+		"closeWindow": "Fechar Janela",
+		"edit": "Editar",
+		"undo": "Desfazer",
+		"redo": "Refazer",
+		"cut": "Cortar",
+		"copy": "Copiar",
+		"paste": "Colar",
+		"selectAll": "Selecionar Tudo",
+		"view": "Visualizar",
+		"window": "Janela",
+		"minimize": "Minimizar",
+		"zoom": "Zoom",
+		"help": "Ajuda"
+	}
+}

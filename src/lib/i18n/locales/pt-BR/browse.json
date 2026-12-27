@@ -1,1 +1,292 @@
-{}
+{
+	"grid": {
+		"a11y": {
+			"loadingMore": "Carregando mais perfis",
+			"loadingProfile": "Carregando perfil"
+		},
+		"empty": {
+			"noProfiles": {
+				"title": "Nenhum perfil encontrado",
+				"description": "Tente mudar ou redefinir seus filtros."
+			},
+			"noMatchingFavorites": {
+				"description": "Nenhum favorito corresponde a esses filtros."
+			},
+			"noFavorites": {
+				"title": "Nenhum favorito ainda",
+				"description": "Toque na estrela no perfil de alguém para salvar aqui."
+			},
+			"resetFilters": "Redefinir filtros"
+		},
+		"errors": {
+			"loadMoreFailed": "Não foi possível carregar mais perfis",
+			"loadProfileFailed": "Não foi possível carregar o perfil",
+			"refreshFailed": "Não foi possível atualizar os perfis"
+		},
+		"searchFilters": {
+			"errors": {
+				"loadFailed": "Não foi possível carregar os filtros",
+				"updateFailed": "Não foi possível salvar os filtros"
+			}
+		}
+	},
+	"locationChange": {
+		"a11y": {
+			"change": "Mudar localização",
+			"autoUpdating": "A localização está sendo atualizada automaticamente"
+		}
+	},
+	"locationEmpty": {
+		"title": "Escolher localização",
+		"description": "Use sua localização atual ou escolha no mapa para encontrar perfis por perto.",
+		"useCurrentLocation": "Usar localização atual",
+		"pickManually": "Escolher no mapa"
+	},
+	"gridFilters": {
+		"title": "Filtros"
+	},
+	"quickFilters": {
+		"a11y": {
+			"allFilters": "Todos os filtros",
+			"toolbar": "Filtros rápidos"
+		}
+	},
+	"filters": {
+		"noMin": "Sem mín.",
+		"noMax": "Sem máx.",
+		"ageAndOver_one": "{{count}} ano ou mais",
+		"ageAndOver_many": "{{count}} anos ou mais",
+		"ageAndOver_other": "{{count}} anos ou mais",
+		"withinDistance": "Até {{distance}}",
+		"apply": "Aplicar",
+		"reset": "Redefinir",
+		"less": "Menos",
+		"more": "Mais",
+		"age": {
+			"a11y": {
+				"minimum": "Idade mínima",
+				"maximum": "Idade máxima",
+				"toggle": "Filtrar por idade"
+			}
+		},
+		"height": {
+			"a11y": {
+				"minimum": "Altura mínima",
+				"maximum": "Altura máxima"
+			}
+		},
+		"weight": {
+			"a11y": {
+				"minimum": "Peso mínimo",
+				"maximum": "Peso máximo"
+			}
+		},
+		"distance": {
+			"a11y": {
+				"maximum": "Distância máxima"
+			}
+		},
+		"tags": {
+			"selected_one": "{{count}} selecionada",
+			"selected_many": "{{count}} selecionadas",
+			"selected_other": "{{count}} selecionadas",
+			"truncated": {
+				"matches_one": "{{count}} tag encontrada.",
+				"matches_many": "{{count}} tags encontradas.",
+				"matches_other": "{{count}} tags encontradas.",
+				"shown_one": "Mostrando a primeira {{count}}. Continue digitando para refinar os resultados.",
+				"shown_many": "Mostrando as primeiras {{count}}. Continue digitando para refinar os resultados.",
+				"shown_other": "Mostrando as primeiras {{count}}. Continue digitando para refinar os resultados."
+			},
+			"noMatches": "Nenhuma tag corresponde a “{{query}}”",
+			"errors": {
+				"loadFailed": "Não foi possível carregar as tags"
+			}
+		}
+	},
+	"rightNow": {
+		"filters": {
+			"errors": {
+				"loadFailed": "Não foi possível carregar os filtros do Right Now",
+				"updateFailed": "Não foi possível atualizar os filtros do Right Now"
+			},
+			"sort": {
+				"newest": "Mais recentes",
+				"distance": "Distância"
+			},
+			"a11y": {
+				"sort": "Ordenar: {{sort}}"
+			},
+			"hosting": {
+				"label": "Local",
+				"hosting": "Com local",
+				"notHosting": "Sem local",
+				"a11y": {
+					"toggle": "Filtrar por local"
+				}
+			}
+		},
+		"feed": {
+			"newPosts": "Novos posts",
+			"errors": {
+				"refreshFailed": "Não foi possível atualizar o Right Now"
+			}
+		},
+		"empty": {
+			"noResults": {
+				"description": "Nenhum post corresponde a esses filtros."
+			},
+			"noPosts": {
+				"title": "Nenhum post ainda",
+				"description": "Ninguém por perto está no Right Now.",
+				"noOneElse": "Mais ninguém por perto está no Right Now.",
+				"joinFirst": "Ninguém por perto está no Right Now. Entre e seja o primeiro."
+			}
+		},
+		"post": {
+			"joined": "{{name}} entrou",
+			"joinedAnonymous": "Entrou",
+			"discreet": "Post discreto",
+			"age_one": "{{count}} ano",
+			"age_many": "{{count}} anos",
+			"age_other": "{{count}} anos",
+			"underReview": "Em análise",
+			"edit": "Editar",
+			"message": "Mensagem",
+			"hosting": "Com local",
+			"a11y": {
+				"viewProfile": "Ver perfil de {{name}}",
+				"viewProfileAnonymous": "Ver perfil",
+				"message": "Enviar mensagem para {{name}}",
+				"edit": "Editar seu post",
+				"report": "Denunciar post"
+			}
+		},
+		"photo": {
+			"alt": "Foto do post",
+			"mayContainNudity": "Pode conter nudez",
+			"a11y": {
+				"open": "Abrir foto"
+			}
+		},
+		"timeLeft": {
+			"seconds": "{{seconds}}s",
+			"minutes": "{{minutes}}min",
+			"hours": "{{hours}}h",
+			"hoursMinutes": "{{hours}}h {{minutes}}min"
+		},
+		"join": {
+			"label": "Entrar",
+			"allowance_one": "Resta {{count}}",
+			"allowance_many": "Restam {{count}}",
+			"allowance_other": "Restam {{count}}",
+			"allowanceNone": "Restam 0",
+			"a11y": {
+				"withAllowance": "Entrar · {{allowance}}",
+				"exhausted": "Entrar · {{allowance}}. Não há mais posts grátis nesta área"
+			},
+			"running": {
+				"active": "Falta {{time}}",
+				"off": "Desativado · {{time}}",
+				"a11y": {
+					"active": "Seu post no Right Now, tempo restante: {{time}}",
+					"off": "Seu post no Right Now, desativado, tempo restante: {{time}}"
+				}
+			},
+			"confirm": {
+				"title": "Entrar no Right Now?",
+				"description": "Você vai aparecer como “Entrou” até adicionar um post.",
+				"join": "Entrar agora"
+			}
+		},
+		"sheet": {
+			"title": "Right Now",
+			"status": {
+				"active": "Ativo · falta {{time}}",
+				"off": "Desativado · falta {{time}}"
+			},
+			"a11y": {
+				"visible": "Mostrar meu post"
+			},
+			"text": {
+				"label": "Texto",
+				"placeholder": "O que você está procurando?"
+			},
+			"hosting": "Com local",
+			"rejected": {
+				"textAndPhoto": "Seu texto e sua foto foram recusados",
+				"photo": "Sua foto foi recusada",
+				"text": "Seu texto foi recusado",
+				"noReason": "Nenhum motivo foi informado."
+			},
+			"rejectReason": {
+				"bullying": "Bullying",
+				"selfHarm": "Automutilação",
+				"drugPatterns": "Padrões ligados a drogas",
+				"hateSpeech": "Discurso de ódio",
+				"sexSolicitation": "Solicitação de sexo",
+				"spamDisruption": "Spam/perturbação",
+				"underage": "Conteúdo com menores",
+				"other": "Outro"
+			},
+			"location": {
+				"showOnMap": "Me mostrar no mapa",
+				"accuracy": "Precisão da localização",
+				"radius": "Em um raio de cerca de {{distance}}"
+			},
+			"photo": {
+				"label": "Foto",
+				"altRejected": "Foto do post, recusada",
+				"remove": "Remover foto",
+				"keep": "Manter foto",
+				"uploading": "Enviando foto",
+				"add": "Adicionar foto",
+				"upload": "Enviar uma foto",
+				"addToPost": "Adicionar ao post",
+				"errors": {
+					"uploadFailed": "Não foi possível enviar a foto",
+					"pickerFailed": "Não foi possível abrir o seletor de fotos",
+					"tooSmall": "Essa foto é pequena demais"
+				}
+			}
+		},
+		"ownPost": {
+			"errors": {
+				"joinFailed": "Não foi possível entrar no Right Now",
+				"saveFailed": "Não foi possível salvar seu post",
+				"turnOffFailed": "Não foi possível desativar o Right Now",
+				"turnOnFailed": "Não foi possível ativar o Right Now"
+			},
+			"noFreePosts": "Não há mais posts grátis nesta área",
+			"alreadyRunning": "Você já tem um post ativo",
+			"rejected": "Seu post foi recusado",
+			"why": "Por quê?"
+		}
+	},
+	"locationChooser": {
+		"map": {
+			"zoomIn": "Aumentar zoom",
+			"zoomOut": "Diminuir zoom",
+			"selectedLocation": "Local selecionado",
+			"attribution": "Colaboradores do OpenStreetMap"
+		},
+		"autoUpdate": "Atualizar automaticamente por GPS",
+		"searchPlaceholder": "Buscar lugares…",
+		"a11y": {
+			"title": "Escolher localização",
+			"description": "Arraste o mapa para colocar o alfinete onde você quer navegar.",
+			"locateMe": "Ir para a localização atual",
+			"results": "Lugares"
+		}
+	},
+	"location": {
+		"permissionDenied": "Permissão de localização negada. Mude isso nos ajustes do sistema para usar o GPS.",
+		"preciseLocationOff": "A localização precisa está desativada. Ative nos ajustes do sistema para usar o GPS.",
+		"locationServicesOff": "Os serviços de localização estão desativados ou restritos. Ative nos ajustes do sistema para usar o GPS.",
+		"openSettings": "Ajustes",
+		"errors": {
+			"locateFailed": "Não foi possível obter sua localização atual",
+			"autoUpdateFailed": "Não foi possível atualizar sua localização automaticamente"
+		}
+	}
+}

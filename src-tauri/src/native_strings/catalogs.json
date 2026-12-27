@@ -18,6 +18,7 @@
 		"likelyScripts": {
 			"en": "Latn",
 			"fr": "Latn",
+			"pt": "Latn",
 			"ru": "Cyrl"
 		},
 		"parents": {
@@ -207,6 +208,25 @@
 			"webview2_description": "Open Grind nécessite Microsoft Edge WebView2 {{minimumVersion}} ou une version plus récente pour s’afficher correctement (version détectée : {{version}}).",
 			"webview2_update": "Mettez à jour le moteur d’exécution WebView2, puis redémarrez l’application.",
 			"webview_warning_title": "WebView est peut-être obsolète"
+		},
+		"pt-BR": {
+			"apple_sign_in_title": "Entrar com a Apple",
+			"facebook_sign_in_title": "Entrar com o Facebook",
+			"google_sign_in_title": "Entrar com o Google",
+			"location_description": "O Open Grind se atualiza no próprio local, por isso precisa ser executado a partir de {{folder}}.",
+			"location_failed": "O Open Grind não conseguiu se mover. Arraste-o para a pasta Aplicativos no Finder.",
+			"location_move": "Mover para Aplicativos",
+			"location_quit": "Encerrar",
+			"location_title": "Mova o Open Grind para Aplicativos",
+			"predecessor_description": "Uma versão antiga do Open Grind ainda está aberta. Encerre-a e abra o Open Grind de novo.",
+			"predecessor_quit": "Encerrar",
+			"predecessor_title": "Encerre o Open Grind antigo",
+			"push_paused": "As notificações ficam pausadas até você abrir o Open Grind.",
+			"webkitgtk_description": "O Open Grind precisa do WebKitGTK {{minimumVersion}} ou mais recente para ser exibido corretamente (encontrado: {{version}}).",
+			"webkitgtk_update": "Atualize o webkit2gtk / sua distribuição e reinicie o app.",
+			"webview2_description": "O Open Grind precisa do Microsoft Edge WebView2 {{minimumVersion}} ou mais recente para ser exibido corretamente (encontrado: {{version}}).",
+			"webview2_update": "Atualize o WebView2 Runtime e reinicie o app.",
+			"webview_warning_title": "O WebView pode estar desatualizado"
 		},
 		"ru": {
 			"apple_sign_in_title": "Вход с помощью Apple",

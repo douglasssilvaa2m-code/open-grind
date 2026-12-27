@@ -1,1 +1,249 @@
-{}
+{
+	"addons": {
+		"googleOauth": {
+			"name": "App Open Grind Google OAuth",
+			"stage": {
+				"install": {
+					"available": "App Open Grind Google OAuth disponível",
+					"downloading": "Baixando o app Open Grind Google OAuth…",
+					"verifying": "Verificando o app Open Grind Google OAuth…",
+					"paused": "App Open Grind Google OAuth pronto para baixar",
+					"ready": "App Open Grind Google OAuth baixado",
+					"installing": "Instalando o app Open Grind Google OAuth…"
+				},
+				"update": {
+					"available": "Atualização do app Open Grind Google OAuth disponível",
+					"downloading": "Baixando a atualização do app Open Grind Google OAuth…",
+					"verifying": "Verificando a atualização do app Open Grind Google OAuth…",
+					"paused": "A atualização do app Open Grind Google OAuth está disponível",
+					"ready": "Atualização do app Open Grind Google OAuth baixada",
+					"installing": "Atualizando o app Open Grind Google OAuth…"
+				}
+			},
+			"installed": "App Open Grind Google OAuth instalado",
+			"installedVersion": "App Open Grind Google OAuth instalado: {{tag}}",
+			"updated": "App Open Grind Google OAuth atualizado",
+			"updatedVersion": "App Open Grind Google OAuth atualizado: {{tag}}",
+			"upToDate": "O app Open Grind Google OAuth está atualizado",
+			"errors": {
+				"externallyManaged": "A loja que instalou o app Open Grind Google OAuth gerencia as atualizações dele",
+				"foreignSigner": "Esta versão não é assinada pelo Open Grind, então não pode instalar o app Open Grind Google OAuth",
+				"foreignTarget": "O app Open Grind Google OAuth instalado não é assinado pelo Open Grind. Desinstale para instalar o oficial.",
+				"noReleaseArtifacts": "O app Open Grind Google OAuth não é publicado para este aparelho",
+				"undetermined": "O Open Grind não sabe se pode instalar o app Open Grind Google OAuth",
+				"downloadFailed": "Não foi possível baixar o app Open Grind Google OAuth",
+				"verifyFailed": "Não foi possível verificar o app Open Grind Google OAuth",
+				"saveDownloadFailed": "Não foi possível salvar o download do app Open Grind Google OAuth",
+				"installFailed": "Não foi possível instalar o app Open Grind Google OAuth",
+				"updateFailed": "Não foi possível atualizar o app Open Grind Google OAuth",
+				"noStorageToInstall": "Sem espaço suficiente para instalar o app Open Grind Google OAuth",
+				"noStorageToUpdate": "Sem espaço suficiente para atualizar o app Open Grind Google OAuth",
+				"busy": "Espere o app Open Grind Google OAuth terminar de baixar",
+				"noRelease": "Nenhuma versão do app Open Grind Google OAuth foi publicada ainda"
+			}
+		},
+		"recaptcha": {
+			"name": "Auxiliar Open Grind reCAPTCHA",
+			"stage": {
+				"install": {
+					"available": "Auxiliar Open Grind reCAPTCHA disponível",
+					"downloading": "Baixando o auxiliar Open Grind reCAPTCHA…",
+					"verifying": "Verificando o auxiliar Open Grind reCAPTCHA…",
+					"paused": "Auxiliar Open Grind reCAPTCHA pronto para baixar",
+					"ready": "Auxiliar Open Grind reCAPTCHA baixado",
+					"installing": "Instalando o auxiliar Open Grind reCAPTCHA…"
+				},
+				"update": {
+					"available": "Atualização do auxiliar Open Grind reCAPTCHA disponível",
+					"downloading": "Baixando a atualização do auxiliar Open Grind reCAPTCHA…",
+					"verifying": "Verificando a atualização do auxiliar Open Grind reCAPTCHA…",
+					"paused": "A atualização do auxiliar Open Grind reCAPTCHA está disponível",
+					"ready": "Atualização do auxiliar Open Grind reCAPTCHA baixada",
+					"installing": "Atualizando o auxiliar Open Grind reCAPTCHA…"
+				}
+			},
+			"installed": "Auxiliar Open Grind reCAPTCHA instalado",
+			"installedVersion": "Auxiliar Open Grind reCAPTCHA instalado: {{tag}}",
+			"updated": "Auxiliar Open Grind reCAPTCHA atualizado",
+			"updatedVersion": "Auxiliar Open Grind reCAPTCHA atualizado: {{tag}}",
+			"upToDate": "O auxiliar Open Grind reCAPTCHA está atualizado",
+			"errors": {
+				"externallyManaged": "A loja que instalou o auxiliar Open Grind reCAPTCHA gerencia as atualizações dele",
+				"foreignSigner": "Esta versão não é assinada pelo Open Grind, então não pode instalar o auxiliar Open Grind reCAPTCHA",
+				"foreignTarget": "O auxiliar Open Grind reCAPTCHA instalado não é assinado pelo Open Grind. Desinstale para instalar o oficial.",
+				"noReleaseArtifacts": "O auxiliar Open Grind reCAPTCHA não é publicado para este aparelho",
+				"undetermined": "O Open Grind não sabe se pode instalar o auxiliar Open Grind reCAPTCHA",
+				"downloadFailed": "Não foi possível baixar o auxiliar Open Grind reCAPTCHA",
+				"verifyFailed": "Não foi possível verificar o auxiliar Open Grind reCAPTCHA",
+				"saveDownloadFailed": "Não foi possível salvar o download do auxiliar Open Grind reCAPTCHA",
+				"installFailed": "Não foi possível instalar o auxiliar Open Grind reCAPTCHA",
+				"updateFailed": "Não foi possível atualizar o auxiliar Open Grind reCAPTCHA",
+				"noStorageToInstall": "Sem espaço suficiente para instalar o auxiliar Open Grind reCAPTCHA",
+				"noStorageToUpdate": "Sem espaço suficiente para atualizar o auxiliar Open Grind reCAPTCHA",
+				"busy": "Espere o auxiliar Open Grind reCAPTCHA terminar de baixar",
+				"noRelease": "Nenhuma versão do auxiliar Open Grind reCAPTCHA foi publicada ainda"
+			}
+		},
+		"fcm": {
+			"name": "Serviço Open Grind FCM",
+			"stage": {
+				"install": {
+					"available": "Serviço Open Grind FCM disponível",
+					"downloading": "Baixando o serviço Open Grind FCM…",
+					"verifying": "Verificando o serviço Open Grind FCM…",
+					"paused": "Serviço Open Grind FCM pronto para baixar",
+					"ready": "Serviço Open Grind FCM baixado",
+					"installing": "Instalando o serviço Open Grind FCM…"
+				},
+				"update": {
+					"available": "Atualização do serviço Open Grind FCM disponível",
+					"downloading": "Baixando a atualização do serviço Open Grind FCM…",
+					"verifying": "Verificando a atualização do serviço Open Grind FCM…",
+					"paused": "A atualização do serviço Open Grind FCM está disponível",
+					"ready": "Atualização do serviço Open Grind FCM baixada",
+					"installing": "Atualizando o serviço Open Grind FCM…"
+				}
+			},
+			"installed": "Serviço Open Grind FCM instalado",
+			"installedVersion": "Serviço Open Grind FCM instalado: {{tag}}",
+			"updated": "Serviço Open Grind FCM atualizado",
+			"updatedVersion": "Serviço Open Grind FCM atualizado: {{tag}}",
+			"upToDate": "O serviço Open Grind FCM está atualizado",
+			"errors": {
+				"externallyManaged": "A loja que instalou o serviço Open Grind FCM gerencia as atualizações dele",
+				"foreignSigner": "Esta versão não é assinada pelo Open Grind, então não pode instalar o serviço Open Grind FCM",
+				"foreignTarget": "O serviço Open Grind FCM instalado não é assinado pelo Open Grind. Desinstale para instalar o oficial.",
+				"noReleaseArtifacts": "O serviço Open Grind FCM não é publicado para este aparelho",
+				"undetermined": "O Open Grind não sabe se pode instalar o serviço Open Grind FCM",
+				"downloadFailed": "Não foi possível baixar o serviço Open Grind FCM",
+				"verifyFailed": "Não foi possível verificar o serviço Open Grind FCM",
+				"saveDownloadFailed": "Não foi possível salvar o download do serviço Open Grind FCM",
+				"installFailed": "Não foi possível instalar o serviço Open Grind FCM",
+				"updateFailed": "Não foi possível atualizar o serviço Open Grind FCM",
+				"noStorageToInstall": "Sem espaço suficiente para instalar o serviço Open Grind FCM",
+				"noStorageToUpdate": "Sem espaço suficiente para atualizar o serviço Open Grind FCM",
+				"busy": "Espere o serviço Open Grind FCM terminar de baixar",
+				"noRelease": "Nenhuma versão do serviço Open Grind FCM foi publicada ainda"
+			}
+		}
+	},
+	"stage": {
+		"available": "Nova atualização disponível",
+		"downloading": "Baixando atualização…",
+		"verifying": "Verificando a atualização…",
+		"paused": "Atualização disponível",
+		"ready": "Atualização baixada",
+		"installing": "Instalando…",
+		"hints": {
+			"installOrDismiss": "Toque para instalar, deslize para dispensar",
+			"download": "Toque para baixar",
+			"install": "Toque para instalar",
+			"updateOrDismiss": "Toque para atualizar, deslize para dispensar",
+			"update": "Toque para atualizar"
+		}
+	},
+	"toasts": {
+		"a11y": {
+			"stopDownload": "Parar o download"
+		},
+		"manualInstall": "A atualização está pronta no Finder",
+		"updatedTo": "Atualizado para {{tag}}",
+		"changelog": "Toque para ver as novidades",
+		"downloadFromRelease": "Toque para baixar pela página da versão",
+		"upToDate": "O Open Grind está atualizado"
+	},
+	"errors": {
+		"network": "Não foi possível acessar o servidor de versões",
+		"serverRefused": "O servidor de versões recusou a solicitação",
+		"malformedIndex": "O servidor de versões enviou algo ilegível",
+		"noArtifact": "A versão não tem download para esta plataforma",
+		"verifyFailed": "Não foi possível verificar a atualização",
+		"foreignUrl": "A versão aponta para fora do servidor de versões",
+		"writeFailed": "Não foi possível gravar a atualização no armazenamento",
+		"oversize": "O download foi maior do que a versão informava",
+		"assetReplaced": "A versão mudou durante o download. Tente de novo.",
+		"canceled": "Atualização cancelada",
+		"nothingStaged": "Nenhuma atualização pronta para instalar",
+		"needsUnknownSources": "O Open Grind precisa de permissão para instalar atualizações",
+		"needsManualInstall": "Encerre o Open Grind e arraste-o para Aplicativos",
+		"installFailed": "Não foi possível instalar a atualização",
+		"checkTooSoon": "As atualizações já foram verificadas há pouco",
+		"autoChecksDisabled": "A busca automática por atualizações está desativada",
+		"unknownComponent": "O Open Grind não conhece esse componente",
+		"busy": "Outro download já está em andamento",
+		"busyApp": "Espere a atualização do Open Grind terminar de baixar",
+		"noStorage": "Sem espaço suficiente para instalar a atualização",
+		"noRelease": "Nenhuma versão do Open Grind foi publicada ainda",
+		"checkFailed": "Não foi possível buscar atualizações",
+		"unsupported": {
+			"externallyManaged": "As atualizações são gerenciadas pela loja que instalou o app",
+			"foreignSigner": "Esta versão não é assinada pelo Open Grind",
+			"foreignTarget": "O app instalado não é assinado pelo Open Grind",
+			"undetermined": "O Open Grind não sabe se pode se atualizar",
+			"noReleaseArtifacts": "Nenhuma versão é publicada para esta plataforma",
+			"sandboxed": "O sandbox em que este app roda gerencia as próprias atualizações",
+			"locationNotWritable": "O Open Grind não consegue instalar a atualização na pasta dele"
+		}
+	},
+	"flow": {
+		"finishOtherInstall": "Conclua a outra instalação primeiro",
+		"errors": {
+			"startDownloadFailed": "Não foi possível iniciar o download",
+			"openPermissionScreenFailed": "Não foi possível abrir a tela de permissão de instalação",
+			"stopDownloadFailed": "Não foi possível parar o download",
+			"downloadFailed": "Não foi possível baixar a atualização"
+		}
+	},
+	"checks": {
+		"noUpdates": "Nenhuma atualização disponível",
+		"noAddons": "Nenhum complemento instalado"
+	},
+	"settings": {
+		"checkNow": "Buscar atualizações",
+		"automaticChecks": {
+			"addonsTitle": "Buscar atualizações de complementos automaticamente",
+			"description": {
+				"app": "Consulta periodicamente atualizações do Open Grind em git.opengrind.org. Nenhuma informação de identificação pessoal é enviada, e nenhuma solicitação é armazenada ou analisada.",
+				"appAndAddons": "Consulta periodicamente atualizações do Open Grind e dos complementos em git.opengrind.org. Nenhuma informação de identificação pessoal é enviada, e nenhuma solicitação é armazenada ou analisada.",
+				"addonsOnly": "Consulta periodicamente em git.opengrind.org se há versões mais novas dos complementos instalados. O Open Grind em si não é atualizado por aqui. Nenhuma informação de identificação pessoal é enviada, e nenhuma solicitação é armazenada ou analisada."
+			}
+		},
+		"errors": {
+			"loadFailed": "Não foi possível carregar os ajustes de atualização",
+			"saveFailed": "Não foi possível salvar os ajustes de atualização"
+		}
+	},
+	"push": {
+		"errors": {
+			"enableFailed": "Não foi possível ativar as notificações",
+			"disableFailed": "Não foi possível desativar as notificações",
+			"enableFastModeFailed": "Não foi possível ativar o modo rápido das notificações push",
+			"switchToSlowModeFailed": "Não foi possível mudar as notificações push para o modo lento",
+			"relayNoDistributor": "Instale um app distribuidor UnifiedPush, como o ntfy, e tente de novo.",
+			"relayActionRequired": "Termine de configurar seu app distribuidor UnifiedPush e tente de novo.",
+			"relayServerUnavailable": "O servidor do Open Grind não está respondendo. Tente mais tarde.",
+			"relayServerUnverified": "O servidor do Open Grind falhou na verificação de segurança, então o Open Grind não enviou nada a ele.",
+			"relayDestinationRejected": "O servidor do Open Grind não consegue entregar ao seu app UnifiedPush. Tente outro app UnifiedPush.",
+			"relayDestinationFull": "Há configurações demais usando este endereço UnifiedPush. Tente outro app UnifiedPush.",
+			"relayEnrollmentExists": "O servidor do Open Grind já tem esta configuração. Tente de novo.",
+			"relayStopped": "O modo rápido parou de funcionar. Configure de novo.",
+			"relayStoppedUnverified": "O modo rápido parou porque o servidor do Open Grind falhou na verificação de segurança.",
+			"relayStoppedOutdated": "Atualize o Open Grind para manter as notificações do modo rápido.",
+			"relayStoppedServerChanged": "O modo rápido está desativado porque esta versão usa outro servidor push.",
+			"relayStoppedAction": "Configurar",
+			"relayUpdateAction": "Atualizar",
+			"apnsRegistrationFailed": "Não foi possível registrar para notificações. Tente de novo."
+		},
+		"paused": "As notificações ficam pausadas até você abrir o Open Grind."
+	},
+	"transfers": {
+		"channel": "Transferências"
+	},
+	"location": {
+		"title": "Mova o Open Grind para Aplicativos",
+		"description": "O Open Grind se atualiza no próprio local, por isso precisa ser executado a partir de {{folder}}.",
+		"quit": "Encerrar",
+		"move": "Mover para Aplicativos",
+		"failed": "O Open Grind não conseguiu se mover. Arraste-o para a pasta Aplicativos no Finder."
+	}
+}

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="addon_install_transfer_title_fcm">Baixando o serviço Open Grind FCM…</string>
+	<string name="addon_install_transfer_title_google_oauth">Baixando o app Open Grind Google OAuth…</string>
+	<string name="addon_install_transfer_title_recaptcha">Baixando o auxiliar Open Grind reCAPTCHA…</string>
+	<string name="addon_update_transfer_title_fcm">Baixando a atualização do serviço Open Grind FCM…</string>
+	<string name="addon_update_transfer_title_google_oauth">Baixando a atualização do app Open Grind Google OAuth…</string>
+	<string name="addon_update_transfer_title_recaptcha">Baixando a atualização do auxiliar Open Grind reCAPTCHA…</string>
+	<string name="media_upload_transfer_title">Enviando mídia…</string>
+	<string name="push_body_album">Compartilhou um álbum</string>
+	<string name="push_body_album_reaction">Reagiu ao seu álbum</string>
+	<string name="push_body_audio">Enviou um áudio para você</string>
+	<string name="push_body_expiring_image">Enviou uma imagem temporária para você</string>
+	<string name="push_body_gaymoji">Enviou um Gaymoji para você</string>
+	<string name="push_body_gif">Enviou um GIF para você</string>
+	<string name="push_body_location">Enviou a localização para você</string>
+	<string name="push_body_message">Enviou uma mensagem para você</string>
+	<string name="push_body_picture">Enviou uma imagem para você</string>
+	<string name="push_body_tap">Mandou um tap para você</string>
+	<string name="push_body_video">Enviou um vídeo para você</string>
+	<string name="push_channel_messages">Novas mensagens</string>
+	<string name="push_channel_taps">Taps recebidos</string>
+	<string name="push_self">Você</string>
+	<string name="push_someone">Alguém</string>
+	<string name="transfer_channel_name">Transferências</string>
+	<string name="update_transfer_title">Baixando atualização…</string>
+	<string name="webview_warning_continue">Continuar mesmo assim</string>
+	<string name="webview_warning_description">O Open Grind pode não ser exibido corretamente em versões antigas do Android System WebView. Esta versão requer o WebView %1$s ou mais recente.</string>
+	<string name="webview_warning_detected">Provedor detectado: %1$s (%2$s)</string>
+	<string name="webview_warning_title">O Android WebView pode estar desatualizado</string>
+	<string name="webview_warning_unknown_provider">Provedor desconhecido</string>
+	<string name="webview_warning_unknown_version">Versão desconhecida</string>
+	<string name="webview_warning_update">Atualizar WebView</string>
+</resources>

@@ -1,1 +1,216 @@
-{}
+{
+	"actions": {
+		"close": "Fechar",
+		"cancel": "Cancelar",
+		"continue": "Continuar",
+		"delete": "Apagar",
+		"retry": "Tentar de novo",
+		"copyError": "Copiar detalhes do erro",
+		"learnMore": "Saiba mais",
+		"save": "Salvar",
+		"signOut": "Sair"
+	},
+	"time": {
+		"justNow": "Agora mesmo",
+		"minutes_one": "{{count}} min",
+		"minutes_many": "{{count}} min",
+		"minutes_other": "{{count}} min",
+		"hours_one": "{{count}} h",
+		"hours_many": "{{count}} h",
+		"hours_other": "{{count}} h",
+		"yesterday": "Ontem",
+		"today": "Hoje"
+	},
+	"format": {
+		"range": "{{min}}–{{max}}"
+	},
+	"units": {
+		"feetInches": "{{feet}}′{{inches}}″"
+	},
+	"unimplemented": {
+		"title": "Não implementado"
+	},
+	"someone": "Alguém",
+	"newNotification": "Nova notificação",
+	"carousel": {
+		"a11y": {
+			"carouselRole": "carrossel",
+			"slideRole": "slide"
+		}
+	},
+	"commandDialog": {
+		"a11y": {
+			"title": "Central de comandos",
+			"description": "Busque um comando para executar."
+		}
+	},
+	"spinner": {
+		"a11y": {
+			"loading": "Carregando"
+		}
+	},
+	"updates": {
+		"checkAutomatically": "Buscar atualizações automaticamente"
+	},
+	"desktopEntry": {
+		"errors": {
+			"addFailed": "Não foi possível adicionar o Open Grind ao menu de apps",
+			"removeFailed": "Não foi possível remover o Open Grind do menu de apps"
+		}
+	},
+	"sections": {
+		"interest": "Interesse"
+	},
+	"filters": {
+		"noResults": "Nenhum resultado",
+		"notSpecified": "Não informado",
+		"online": "Online",
+		"rightNow": "Right Now",
+		"position": {
+			"label": "Posição",
+			"a11y": {
+				"toggle": "Filtrar por posição"
+			}
+		},
+		"distance": {
+			"label": "Distância",
+			"a11y": {
+				"toggle": "Filtrar por distância"
+			}
+		},
+		"favorites": "Favoritos",
+		"fresh": "Novos",
+		"haventChattedToday": "Sem conversa hoje",
+		"age": {
+			"label": "Idade"
+		},
+		"height": {
+			"label": "Altura"
+		},
+		"weight": {
+			"label": "Peso"
+		},
+		"genders": {
+			"label": "Gênero"
+		},
+		"tags": {
+			"label": "Tags"
+		},
+		"photos": {
+			"label": "Fotos",
+			"hasPhotos": "Com fotos",
+			"hasFacePics": "Com fotos de rosto",
+			"hasAlbums": "Com álbuns"
+		},
+		"options": {
+			"tribes": "Tribos deles",
+			"tribesImInto": "Tribos que curtem",
+			"bodyType": "Tipo de corpo",
+			"relationshipStatus": "Status de relacionamento",
+			"acceptNsfwPics": "Aceita fotos NSFW",
+			"lookingFor": "Procurando",
+			"meetAt": "Onde encontrar"
+		},
+		"a11y": {
+			"applied": "Aplicado"
+		}
+	},
+	"media": {
+		"errors": {
+			"unsupportedFile": "Esse arquivo não é foto nem vídeo",
+			"linkNotMedia": "Esse link não é de foto nem de vídeo",
+			"linkTooLarge": "Esse arquivo é grande demais para adicionar",
+			"readFailed": "Não foi possível ler esse arquivo",
+			"linkFailed": "Não foi possível baixar essa imagem",
+			"videosNotAllowed": "Não dá para adicionar vídeos aqui",
+			"videoUnreadable": "O formato desse vídeo não pode ser lido",
+			"photoTooLarge": "Fotos com mais de {{megabytes}} MB não podem ser enviadas",
+			"notAPhoto": "Só dá para enviar fotos aqui",
+			"photoSizeUnreadable": "Não foi possível ler o tamanho dessa foto",
+			"photoUnloadable": "Não foi possível carregar essa foto",
+			"photoDamaged": "Foto ilegível ou danificada",
+			"heicUnsupported": "Fotos HEIC ainda não são compatíveis com esta plataforma",
+			"photoUndecodable": "Não foi possível decodificar a foto",
+			"outsideReadableFolders": "Esse arquivo está fora das pastas que este app pode ler",
+			"pickedItemsLoadFailed_one": "Não foi possível carregar {{count}} dos itens escolhidos",
+			"pickedItemsLoadFailed_many": "Não foi possível carregar {{count}} dos itens escolhidos",
+			"pickedItemsLoadFailed_other": "Não foi possível carregar {{count}} dos itens escolhidos"
+		},
+		"uploadPhotosOrVideos": "Enviar fotos ou vídeos",
+		"drop": {
+			"onlyPhotosAndVideos": "Só dá para soltar fotos e vídeos aqui",
+			"onlyPhotos": "Só dá para soltar fotos aqui"
+		},
+		"slots": {
+			"a11y": {
+				"removed": "{{label}}, marcado para remoção",
+				"reorderHint": "Para mover, pressione Espaço, use as setas e pressione Espaço de novo",
+				"lifted": "Item pego na posição {{position}} de {{total}}",
+				"moved": "Movido para a posição {{position}} de {{total}}",
+				"dropped": "Solto na posição {{position}} de {{total}}",
+				"cancelled": "Movimentação cancelada",
+				"move": "Mover: {{label}}",
+				"place": "Colocar na posição {{position}} de {{total}}",
+				"cancelMove": "Cancelar movimentação"
+			}
+		}
+	},
+	"albumShare": {
+		"errors": {
+			"shareFailed": "Não foi possível compartilhar o álbum",
+			"unshareFailed": "Não foi possível parar de compartilhar o álbum"
+		}
+	},
+	"profileList": {
+		"unavailable": "Perfil indisponível",
+		"profileId": "ID: {{id}}",
+		"errors": {
+			"loadFailed": "Não foi possível carregar os perfis"
+		},
+		"a11y": {
+			"profileId": "ID {{id}}",
+			"toggle": "{{label}}: {{name}}",
+			"loadingProfile": "Carregando perfil"
+		}
+	},
+	"location": {
+		"permissionReason": "O Open Grind usa sua localização para mostrar perfis por perto no Grid e, quando você quiser, compartilhar em um chat.",
+		"errors": {
+			"saveFailed": "Não foi possível salvar a localização"
+		}
+	},
+	"microphone": {
+		"permissionReason": "O Open Grind usa seu microfone para gravar mensagens de voz que você envia em um chat."
+	},
+	"genders": {
+		"errors": {
+			"loadFailed": "Não foi possível carregar os gêneros"
+		}
+	},
+	"tags": {
+		"searchPlaceholder": "Buscar tags…"
+	},
+	"profileFields": {
+		"healthPractices": "Práticas de saúde"
+	},
+	"profileSections": {
+		"stats": "Características",
+		"expectations": "Expectativas",
+		"health": "Saúde",
+		"socials": "Redes sociais"
+	},
+	"chat": {
+		"writeMessage": "Escreva uma mensagem…"
+	},
+	"addons": {
+		"fdroidNotice": "Ao instalar, você escolhe ignorar as verificações do F-Droid."
+	},
+	"viewability": {
+		"errors": {
+			"blockFailed": "Não foi possível bloquear",
+			"unblockFailed": "Não foi possível desbloquear",
+			"hideFailed": "Não foi possível ocultar",
+			"unhideFailed": "Não foi possível reexibir"
+		}
+	}
+}

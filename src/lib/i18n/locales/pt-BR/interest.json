@@ -1,1 +1,46 @@
-{}
+{
+	"tabs": {
+		"views": "Visitas",
+		"taps": "Taps"
+	},
+	"taps": {
+		"empty": {
+			"title": "Nenhum tap ainda",
+			"description": "Navegue pelo <gridLink>Grid</gridLink> para achar gente, e talvez mandem um tap de volta."
+		},
+		"errors": {
+			"refreshFailed": "Não foi possível atualizar os taps"
+		},
+		"notification": "Mandou um tap para você"
+	},
+	"views": {
+		"empty": {
+			"title": "Nenhuma visita ainda",
+			"description": "Quando alguém visitar seu perfil, vai aparecer aqui."
+		},
+		"untracked": {
+			"title": "Viewed Me está desativado",
+			"description": "O Grindr não está registrando quem visita seu perfil porque “Show Me In Viewed Me List” está desativado nos ajustes do Grindr. Ativar aqui também muda no app oficial do Grindr, onde isso permite que as pessoas vejam quando você visita o perfil delas. O Open Grind só avisa as pessoas se “Revelar visitas a perfis” estiver ativado nos ajustes de privacidade dele.",
+			"enable": "Ativar"
+		},
+		"preview": {
+			"a11y": {
+				"secretAdmirer": "Admirador secreto",
+				"hiddenViewer": "Visitante oculto"
+			},
+			"totalViews_one": "{{count}} visita",
+			"totalViews_many": "{{count}} visitas",
+			"totalViews_other": "{{count}} visitas",
+			"viewCount_one": "{{count}}<srOnly>visita</srOnly>",
+			"viewCount_many": "{{count}}<srOnly>visitas</srOnly>",
+			"viewCount_other": "{{count}}<srOnly>visitas</srOnly>",
+			"cappedViewCount_one": "{{count}}+<srOnly>visitas</srOnly>",
+			"cappedViewCount_many": "{{count}}+<srOnly>visitas</srOnly>",
+			"cappedViewCount_other": "{{count}}+<srOnly>visitas</srOnly>"
+		},
+		"errors": {
+			"refreshFailed": "Não foi possível atualizar as visitas",
+			"turnOnViewedMeFailed": "Não foi possível ativar o Viewed Me"
+		}
+	}
+}
