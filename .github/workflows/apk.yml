@@ -21,13 +21,20 @@ jobs:
         env:
           OPEN_GRIND_ANDROID_ABI: aarch64
         run: nix run .#build-android
-      - name: Assinar com chave de teste
+      - name: Assinar
+        env:
+          CHAVE: ${{ secrets.APK_KEYSTORE_B64 }}
         run: |
           apk=$(find src-tauri/gen/android/app/build/outputs/apk -name '*.apk' | head -1)
           tools=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
-          keytool -genkeypair -keystore /tmp/teste.jks -storepass android -keypass android \
-            -alias teste -keyalg RSA -keysize 2048 -validity 10000 -dname CN=teste
-          "$tools/apksigner" sign --ks /tmp/teste.jks --ks-pass pass:android --out minha-versao.apk "$apk"
+          if [ -n "$CHAVE" ]; then
+            printf '%s' "$CHAVE" | tr -d '[:space:]' | base64 -d > /tmp/app.jks
+          else
+            echo "::warning::Sem o segredo APK_KEYSTORE_B64: este APK nao instala por cima do anterior"
+            keytool -genkeypair -keystore /tmp/app.jks -storepass android -keypass android \
+              -alias minha -keyalg EC -groupname secp256r1 -validity 10000 -dname CN=teste
+          fi
+          "$tools/apksigner" sign --ks /tmp/app.jks --ks-pass pass:android --out minha-versao.apk "$apk"
       - uses: actions/upload-artifact@v4
         with:
           name: minha-versao-apk
