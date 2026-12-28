@@ -181,7 +181,7 @@
 				class={[
 					"wrap-anywhere",
 					{
-						"font-medium text-white":
+						"font-medium text-foreground":
 							draft === "" &&
 							conversation.data.unreadCount > 0 &&
 							!conversation.data.muted,
