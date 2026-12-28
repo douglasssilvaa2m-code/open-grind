@@ -361,7 +361,7 @@
 				"deviceLost": "A gravação parou porque o microfone foi desconectado",
 				"interrupted": "A gravação foi interrompida",
 				"silenced": "A gravação parou porque o sistema silenciou o microfone",
-				"hidden": "A gravação parou porque o Open Grind saiu da tela",
+				"hidden": "A gravação parou porque o Nimbo saiu da tela",
 				"failed": "A gravação parou por causa de um erro",
 				"sendFailed": "Não foi possível enviar a mensagem de voz"
 			}

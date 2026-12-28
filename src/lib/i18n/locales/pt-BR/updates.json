@@ -150,7 +150,7 @@
 		"updatedTo": "Atualizado para {{tag}}",
 		"changelog": "Toque para ver as novidades",
 		"downloadFromRelease": "Toque para baixar pela página da versão",
-		"upToDate": "O Open Grind está atualizado"
+		"upToDate": "O Nimbo está atualizado"
 	},
 	"errors": {
 		"network": "Não foi possível acessar o servidor de versões",
@@ -164,25 +164,25 @@
 		"assetReplaced": "A versão mudou durante o download. Tente de novo.",
 		"canceled": "Atualização cancelada",
 		"nothingStaged": "Nenhuma atualização pronta para instalar",
-		"needsUnknownSources": "O Open Grind precisa de permissão para instalar atualizações",
-		"needsManualInstall": "Encerre o Open Grind e arraste-o para Aplicativos",
+		"needsUnknownSources": "O Nimbo precisa de permissão para instalar atualizações",
+		"needsManualInstall": "Encerre o Nimbo e arraste-o para Aplicativos",
 		"installFailed": "Não foi possível instalar a atualização",
 		"checkTooSoon": "As atualizações já foram verificadas há pouco",
 		"autoChecksDisabled": "A busca automática por atualizações está desativada",
-		"unknownComponent": "O Open Grind não conhece esse componente",
+		"unknownComponent": "O Nimbo não conhece esse componente",
 		"busy": "Outro download já está em andamento",
-		"busyApp": "Espere a atualização do Open Grind terminar de baixar",
+		"busyApp": "Espere a atualização do Nimbo terminar de baixar",
 		"noStorage": "Sem espaço suficiente para instalar a atualização",
-		"noRelease": "Nenhuma versão do Open Grind foi publicada ainda",
+		"noRelease": "Nenhuma versão do Nimbo foi publicada ainda",
 		"checkFailed": "Não foi possível buscar atualizações",
 		"unsupported": {
 			"externallyManaged": "As atualizações são gerenciadas pela loja que instalou o app",
 			"foreignSigner": "Esta versão não é assinada pelo Open Grind",
 			"foreignTarget": "O app instalado não é assinado pelo Open Grind",
-			"undetermined": "O Open Grind não sabe se pode se atualizar",
+			"undetermined": "O Nimbo não sabe se pode se atualizar",
 			"noReleaseArtifacts": "Nenhuma versão é publicada para esta plataforma",
 			"sandboxed": "O sandbox em que este app roda gerencia as próprias atualizações",
-			"locationNotWritable": "O Open Grind não consegue instalar a atualização na pasta dele"
+			"locationNotWritable": "O Nimbo não consegue instalar a atualização na pasta dele"
 		}
 	},
 	"flow": {
@@ -228,22 +228,22 @@
 			"relayEnrollmentExists": "O servidor do Open Grind já tem esta configuração. Tente de novo.",
 			"relayStopped": "O modo rápido parou de funcionar. Configure de novo.",
 			"relayStoppedUnverified": "O modo rápido parou porque o servidor do Open Grind falhou na verificação de segurança.",
-			"relayStoppedOutdated": "Atualize o Open Grind para manter as notificações do modo rápido.",
+			"relayStoppedOutdated": "Atualize o Nimbo para manter as notificações do modo rápido.",
 			"relayStoppedServerChanged": "O modo rápido está desativado porque esta versão usa outro servidor push.",
 			"relayStoppedAction": "Configurar",
 			"relayUpdateAction": "Atualizar",
 			"apnsRegistrationFailed": "Não foi possível registrar para notificações. Tente de novo."
 		},
-		"paused": "As notificações ficam pausadas até você abrir o Open Grind."
+		"paused": "As notificações ficam pausadas até você abrir o Nimbo."
 	},
 	"transfers": {
 		"channel": "Transferências"
 	},
 	"location": {
-		"title": "Mova o Open Grind para Aplicativos",
-		"description": "O Open Grind se atualiza no próprio local, por isso precisa ser executado a partir de {{folder}}.",
+		"title": "Mova o Nimbo para Aplicativos",
+		"description": "O Nimbo se atualiza no próprio local, por isso precisa ser executado a partir de {{folder}}.",
 		"quit": "Encerrar",
 		"move": "Mover para Aplicativos",
-		"failed": "O Open Grind não conseguiu se mover. Arraste-o para a pasta Aplicativos no Finder."
+		"failed": "O Nimbo não conseguiu se mover. Arraste-o para a pasta Aplicativos no Finder."
 	}
 }

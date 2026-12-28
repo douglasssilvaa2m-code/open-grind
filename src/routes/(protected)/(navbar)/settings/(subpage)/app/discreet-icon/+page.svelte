@@ -24,7 +24,7 @@
 
 	const original: DisguisePreset = {
 		id: ORIGINAL_DISGUISE,
-		name: "Open Grind",
+		name: "Nimbo",
 	};
 
 	let pending = $state<DisguisePreset | null>(null);

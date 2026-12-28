@@ -139,7 +139,7 @@
 		},
 		"appsMenuEntry": {
 			"title": "Mostrar no menu de apps",
-			"description": "Adicione o Open Grind ao menu de apps para aparecer no lançador com o ícone dele."
+			"description": "Adicione o Nimbo ao menu de apps para aparecer no lançador com o ícone dele."
 		},
 		"stayOnline": {
 			"title": "Ficar online com o app aberto",
@@ -159,7 +159,7 @@
 		},
 		"discreetAppIcon": {
 			"title": "Ícone discreto",
-			"description": "Mude como o Open Grind aparece na tela inicial e na lista de apps.",
+			"description": "Mude como o Nimbo aparece na tela inicial e na lista de apps.",
 			"unimplemented": "O ícone discreto ainda não foi implementado. Acompanhe o progresso em {{issueLink}}.",
 			"stillShown": {
 				"android": "O nome do app ainda aparece nas notificações e nas configurações do sistema.",
@@ -176,8 +176,8 @@
 			},
 			"renameNeedsAdmin": "Renomear o app exige uma conta de administrador.",
 			"restart": {
-				"android": "O Open Grind reinicia como {{appName}}. O atalho na tela inicial é removido, então adicione de novo pela gaveta de apps.",
-				"macos": "O Open Grind reinicia para mudar o nome para {{appName}}."
+				"android": "O Nimbo reinicia como {{appName}}. O atalho na tela inicial é removido, então adicione de novo pela gaveta de apps.",
+				"macos": "O Nimbo reinicia para mudar o nome para {{appName}}."
 			},
 			"confirm": {
 				"title": "Mudar o ícone do app?",

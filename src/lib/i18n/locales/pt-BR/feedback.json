@@ -65,7 +65,7 @@
 		},
 		"unreachable": {
 			"title": "Sem conexão com o Grindr",
-			"description": "O Open Grind não conseguiu conectar ao Grindr para renovar sua sessão. Verifique sua internet e tente de novo. Se continuar acontecendo, copie os detalhes do erro e relate."
+			"description": "O Nimbo não conseguiu conectar ao Grindr para renovar sua sessão. Verifique sua internet e tente de novo. Se continuar acontecendo, copie os detalhes do erro e relate."
 		},
 		"detailAfterAttempts_one": "{{detail}} (após {{count}} tentativa)",
 		"detailAfterAttempts_many": "{{detail}} (após {{count}} tentativas)",
@@ -140,15 +140,15 @@
 		},
 		"ageVerification": {
 			"title": "Verificação de idade obrigatória",
-			"description": "O Grindr exige que você verifique sua idade antes de continuar. Faça isso no app oficial do Grindr e entre de novo. O Open Grind não contorna a verificação de idade."
+			"description": "O Grindr exige que você verifique sua idade antes de continuar. Faça isso no app oficial do Grindr e entre de novo. O Nimbo não contorna a verificação de idade."
 		},
 		"restricted": {
 			"title": "Conta restrita",
 			"description": "Sua conta está restrita no momento e não pode ser usada. Veja os detalhes no app oficial do Grindr."
 		},
 		"unsupportedVersion": {
-			"title": "Atualize o Open Grind",
-			"description": "O Grindr não aceita mais esta versão do Open Grind.",
+			"title": "Atualize o Nimbo",
+			"description": "O Grindr não aceita mais esta versão do Nimbo.",
 			"checkForUpdates": "Buscar atualizações"
 		},
 		"phoneVerification": {
@@ -165,7 +165,7 @@
 	},
 	"entitlementBypass": {
 		"title": "Recurso pago",
-		"explanation": "O Open Grind pode tentar contornar isso falsificando por um instante sua localização para Honduras. <bypassGuideLink>Saiba mais</bypassGuideLink>.",
+		"explanation": "O Nimbo pode tentar contornar isso falsificando por um instante sua localização para Honduras. <bypassGuideLink>Saiba mais</bypassGuideLink>.",
 		"bypass": "Contornar",
 		"needsLocation": "Defina sua localização antes de usar este contorno",
 		"errors": {

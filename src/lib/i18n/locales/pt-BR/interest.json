@@ -20,7 +20,7 @@
 		},
 		"untracked": {
 			"title": "Viewed Me está desativado",
-			"description": "O Grindr não está registrando quem visita seu perfil porque “Show Me In Viewed Me List” está desativado nos ajustes do Grindr. Ativar aqui também muda no app oficial do Grindr, onde isso permite que as pessoas vejam quando você visita o perfil delas. O Open Grind só avisa as pessoas se “Revelar visitas a perfis” estiver ativado nos ajustes de privacidade dele.",
+			"description": "O Grindr não está registrando quem visita seu perfil porque “Show Me In Viewed Me List” está desativado nos ajustes do Grindr. Ativar aqui também muda no app oficial do Grindr, onde isso permite que as pessoas vejam quando você visita o perfil delas. O Nimbo só avisa as pessoas se “Revelar visitas a perfis” estiver ativado nos ajustes de privacidade dele.",
 			"enable": "Ativar"
 		},
 		"preview": {

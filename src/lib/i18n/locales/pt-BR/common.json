@@ -54,8 +54,8 @@
 	},
 	"desktopEntry": {
 		"errors": {
-			"addFailed": "Não foi possível adicionar o Open Grind ao menu de apps",
-			"removeFailed": "Não foi possível remover o Open Grind do menu de apps"
+			"addFailed": "Não foi possível adicionar o Nimbo ao menu de apps",
+			"removeFailed": "Não foi possível remover o Nimbo do menu de apps"
 		}
 	},
 	"sections": {
@@ -174,13 +174,13 @@
 		}
 	},
 	"location": {
-		"permissionReason": "O Open Grind usa sua localização para mostrar perfis por perto no Grid e, quando você quiser, compartilhar em um chat.",
+		"permissionReason": "O Nimbo usa sua localização para mostrar perfis por perto no Grid e, quando você quiser, compartilhar em um chat.",
 		"errors": {
 			"saveFailed": "Não foi possível salvar a localização"
 		}
 	},
 	"microphone": {
-		"permissionReason": "O Open Grind usa seu microfone para gravar mensagens de voz que você envia em um chat."
+		"permissionReason": "O Nimbo usa seu microfone para gravar mensagens de voz que você envia em um chat."
 	},
 	"genders": {
 		"errors": {

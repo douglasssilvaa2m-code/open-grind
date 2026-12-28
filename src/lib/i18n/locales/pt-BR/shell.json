@@ -1,5 +1,5 @@
 {
-	"documentTitle": "{{page}} — Open Grind",
+	"documentTitle": "{{page}} — Nimbo",
 	"error": {
 		"pageNotFound": "Página não encontrada",
 		"title": "Erro inesperado",
@@ -81,7 +81,7 @@
 		"title": "Boas-vindas",
 		"tagline": "Cliente não oficial do Grindr",
 		"description": "Multiplataforma, grátis, livre, sem anúncios, sem rastreadores, focado em privacidade e feito pela comunidade",
-		"addToAppsMenu": "Adicionar o Open Grind ao menu de apps",
+		"addToAppsMenu": "Adicionar o Nimbo ao menu de apps",
 		"start": "Começar",
 		"errors": {
 			"finishSetupFailed": "Não foi possível concluir a configuração"
@@ -89,7 +89,7 @@
 	},
 	"webViewWarning": {
 		"title": "O Android WebView pode estar desatualizado",
-		"description": "O Open Grind pode não ser exibido corretamente em versões antigas do Android System WebView. Esta versão requer o WebView {{minimumVersion}} ou mais recente.",
+		"description": "O Nimbo pode não ser exibido corretamente em versões antigas do Android System WebView. Esta versão requer o WebView {{minimumVersion}} ou mais recente.",
 		"detected": "Provedor detectado: {{provider}} ({{version}})",
 		"unknownProvider": "Provedor desconhecido",
 		"unknownVersion": "Versão desconhecida",
@@ -98,26 +98,26 @@
 		"desktop": {
 			"title": "O WebView pode estar desatualizado",
 			"webView2": {
-				"description": "O Open Grind precisa do Microsoft Edge WebView2 {{minimumVersion}} ou mais recente para ser exibido corretamente (encontrado: {{version}}).",
+				"description": "O Nimbo precisa do Microsoft Edge WebView2 {{minimumVersion}} ou mais recente para ser exibido corretamente (encontrado: {{version}}).",
 				"update": "Atualize o WebView2 Runtime e reinicie o app."
 			},
 			"webKitGtk": {
-				"description": "O Open Grind precisa do WebKitGTK {{minimumVersion}} ou mais recente para ser exibido corretamente (encontrado: {{version}}).",
+				"description": "O Nimbo precisa do WebKitGTK {{minimumVersion}} ou mais recente para ser exibido corretamente (encontrado: {{version}}).",
 				"update": "Atualize o webkit2gtk / sua distribuição e reinicie o app."
 			}
 		}
 	},
 	"predecessor": {
-		"title": "Encerre o Open Grind antigo",
-		"description": "Uma versão antiga do Open Grind ainda está aberta. Encerre-a e abra o Open Grind de novo.",
+		"title": "Encerre o Nimbo antigo",
+		"description": "Uma versão antiga do Nimbo ainda está aberta. Encerre-a e abra o Nimbo de novo.",
 		"quit": "Encerrar"
 	},
 	"menuBar": {
-		"about": "Sobre o Open Grind",
+		"about": "Sobre o Nimbo",
 		"services": "Serviços",
-		"hide": "Ocultar Open Grind",
+		"hide": "Ocultar Nimbo",
 		"hideOthers": "Ocultar Outros",
-		"quit": "Encerrar Open Grind",
+		"quit": "Encerrar Nimbo",
 		"file": "Arquivo",
 		"closeWindow": "Fechar Janela",
 		"edit": "Editar",

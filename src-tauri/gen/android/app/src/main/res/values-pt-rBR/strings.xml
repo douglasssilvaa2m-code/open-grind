@@ -25,7 +25,7 @@
 	<string name="transfer_channel_name">Transferências</string>
 	<string name="update_transfer_title">Baixando atualização…</string>
 	<string name="webview_warning_continue">Continuar mesmo assim</string>
-	<string name="webview_warning_description">O Open Grind pode não ser exibido corretamente em versões antigas do Android System WebView. Esta versão requer o WebView %1$s ou mais recente.</string>
+	<string name="webview_warning_description">O Nimbo pode não ser exibido corretamente em versões antigas do Android System WebView. Esta versão requer o WebView %1$s ou mais recente.</string>
 	<string name="webview_warning_detected">Provedor detectado: %1$s (%2$s)</string>
 	<string name="webview_warning_title">O Android WebView pode estar desatualizado</string>
 	<string name="webview_warning_unknown_provider">Provedor desconhecido</string>
