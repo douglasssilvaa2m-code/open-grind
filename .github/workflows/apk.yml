@@ -67,7 +67,11 @@ jobs:
           f=app/src/main/java/org/opengrind/google_oauth/OpenGrindTrust.kt
           sed -i "s/2805FDD8F0BADB9424D3244C5E5B3473CEF5B8798EC1117382E89EDA45C3658C/$CERT/; /90F4BB85/d" $f
           grep -q "$CERT" $f
-          sed -i 's/>Open Grind Google OAuth</>Nimbo Google</' app/src/main/res/values/strings.xml
+      - uses: actions/checkout@v4
+        with:
+          path: nimbo
+      - name: Aplicar nome, ícone e textos do Nimbo
+        run: python3 -I nimbo/contrib/nimbo-google/aplicar.py
       - name: Compilar
         run: nix run .#build-android
       - name: Assinar
