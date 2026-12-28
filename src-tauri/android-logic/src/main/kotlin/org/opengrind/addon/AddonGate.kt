@@ -3,6 +3,9 @@ package org.opengrind.addon
 import org.opengrind.update.InstallGate
 
 object AddonGate {
+	// Preenchido pelo GitHub Actions com o certificado da sua chave.
+	private const val OWN_CERT_SHA256 = ""
+
 	private val releaseCertSha256: ByteArray = InstallGate.RELEASE_CERT_SHA256
 		.chunked(2)
 		.map { pair -> pair.toInt(16).toByte() }
@@ -55,5 +58,7 @@ object AddonGate {
 	): Boolean = callingPackage == addonPackage && releaseSigned(addonPackage, certificates)
 
 	private fun releaseSigned(addonPackage: String, certificates: SigningCertificates): Boolean =
-		certificates.has(packageName = addonPackage, sha256 = releaseCertSha256)
+		certificates.has(packageName = addonPackage, sha256 = releaseCertSha256) ||
+			(OWN_CERT_SHA256.isNotEmpty() &&
+				certificates.has(packageName = addonPackage, sha256 = OWN_CERT_SHA256.hexToByteArray()))
 }

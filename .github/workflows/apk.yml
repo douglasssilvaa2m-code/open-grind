@@ -17,25 +17,65 @@ jobs:
         with:
           submodules: recursive
       - uses: cachix/install-nix-action@v31
+      - name: Preparar a chave
+        env:
+          CHAVE: ${{ secrets.APK_KEYSTORE_B64 }}
+        run: |
+          test -n "$CHAVE" || { echo "::error::Falta o segredo APK_KEYSTORE_B64"; exit 1; }
+          printf '%s' "$CHAVE" | tr -d '[:space:]' | base64 -d > /tmp/app.jks
+          cert=$(keytool -exportcert -keystore /tmp/app.jks -storepass android -alias minha | sha256sum | cut -c1-64 | tr a-f A-F)
+          echo "CERT=$cert" >> "$GITHUB_ENV"
+      - name: Confiar na sua chave
+        run: |
+          f=src-tauri/android-logic/src/main/kotlin/org/opengrind/addon/AddonGate.kt
+          sed -i "s/OWN_CERT_SHA256 = \"\"/OWN_CERT_SHA256 = \"$CERT\"/" $f
+          grep -q "$CERT" $f
       - name: Compilar
         env:
           OPEN_GRIND_ANDROID_ABI: aarch64
         run: nix run .#build-android
       - name: Assinar
-        env:
-          CHAVE: ${{ secrets.APK_KEYSTORE_B64 }}
         run: |
           apk=$(find src-tauri/gen/android/app/build/outputs/apk -name '*.apk' | head -1)
           tools=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
-          if [ -n "$CHAVE" ]; then
-            printf '%s' "$CHAVE" | tr -d '[:space:]' | base64 -d > /tmp/app.jks
-          else
-            echo "::warning::Sem o segredo APK_KEYSTORE_B64: este APK nao instala por cima do anterior"
-            keytool -genkeypair -keystore /tmp/app.jks -storepass android -keypass android \
-              -alias minha -keyalg EC -groupname secp256r1 -validity 10000 -dname CN=teste
-          fi
           "$tools/apksigner" sign --ks /tmp/app.jks --ks-pass pass:android --out minha-versao.apk "$apk"
       - uses: actions/upload-artifact@v4
         with:
           name: minha-versao-apk
           path: minha-versao.apk
+
+  login-google:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: open-grind/google-oauth-app
+          ref: f1168a56100fd2310fa37c3c8dfa0f5ebdcdb8a2
+          submodules: recursive
+      - uses: cachix/install-nix-action@v31
+      - name: Preparar a chave
+        env:
+          CHAVE: ${{ secrets.APK_KEYSTORE_B64 }}
+        run: |
+          test -n "$CHAVE" || { echo "::error::Falta o segredo APK_KEYSTORE_B64"; exit 1; }
+          printf '%s' "$CHAVE" | tr -d '[:space:]' | base64 -d > /tmp/app.jks
+          cert=$(keytool -exportcert -keystore /tmp/app.jks -storepass android -alias minha | sha256sum | cut -c1-64 | tr a-f A-F)
+          echo "CERT=$cert" >> "$GITHUB_ENV"
+      - name: Confiar no Nimbo
+        run: |
+          f=app/src/main/java/org/opengrind/google_oauth/OpenGrindTrust.kt
+          sed -i "s/2805FDD8F0BADB9424D3244C5E5B3473CEF5B8798EC1117382E89EDA45C3658C/$CERT/; /90F4BB85/d" $f
+          grep -q "$CERT" $f
+          sed -i 's/>Open Grind Google OAuth</>Nimbo Google</' app/src/main/res/values/strings.xml
+      - name: Compilar
+        run: nix run .#build-android
+      - name: Assinar
+        run: |
+          apk=$(find app/build/outputs/apk/release -name '*arm64-v8a*.apk' | head -1)
+          tools=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          "$tools/apksigner" sign --ks /tmp/app.jks --ks-pass pass:android --out nimbo-google.apk "$apk"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nimbo-google-apk
+          path: nimbo-google.apk
