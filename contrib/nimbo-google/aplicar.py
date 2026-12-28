@@ -12,9 +12,11 @@ def trocar(path, antes, depois):
 
 res = "app/src/main/res/"
 trocar(res + "values/strings.xml", ">Open Grind Google OAuth<", ">Nimbo Google<")
-trocar(res + "values/ic_launcher_background.xml", "#000000", "#A8430F")
+trocar(res + "values/ic_launcher_background.xml", "#000000", "#2B2A28")
 
 nuvem = "M38,69C31,69 26,64 26,58C26,52 30,48 36,47C38,38 45,34 54,34C63,34 70,40 71,48C77,48 82,53 82,58.5C82,64 77,69 71,69Z"
+# Fechadura vazada no meio da nuvem, para diferenciar do app principal.
+nuvem += "M54,44a7,7 0 0,1 3.5,13L59,65L49,65L50.5,57a7,7 0 0,1 3.5,-13Z"
 for nome, cor in (("foreground", "#FBE3CF"), ("monochrome", "#FFFFFF")):
     Path(f"{res}drawable/ic_launcher_{nome}.xml").write_text(f"""<?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
@@ -22,7 +24,7 @@ for nome, cor in (("foreground", "#FBE3CF"), ("monochrome", "#FFFFFF")):
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <path android:fillColor="{cor}" android:pathData="{nuvem}" />
+    <path android:fillColor="{cor}" android:fillType="evenOdd" android:pathData="{nuvem}" />
 </vector>
 """)
 
