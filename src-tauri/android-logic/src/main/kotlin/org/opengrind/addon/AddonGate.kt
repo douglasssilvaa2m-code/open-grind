@@ -60,5 +60,5 @@ object AddonGate {
 	private fun releaseSigned(addonPackage: String, certificates: SigningCertificates): Boolean =
 		certificates.has(packageName = addonPackage, sha256 = releaseCertSha256) ||
 			(OWN_CERT_SHA256.isNotEmpty() &&
-				certificates.has(packageName = addonPackage, sha256 = OWN_CERT_SHA256.hexToByteArray()))
+				certificates.has(packageName = addonPackage, sha256 = OWN_CERT_SHA256.chunked(2).map { it.toInt(16).toByte() }.toByteArray()))
 }
