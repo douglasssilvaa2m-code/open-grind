@@ -6,6 +6,7 @@
 	import { getConversations } from "#lib/chat/conversations-context.svelte.ts";
 	import MessageTextInput from "#lib/components/shared/MessageTextInput.svelte";
 	import { t } from "#lib/i18n/index.ts";
+	import QuickReplies from "#lib/nimbo/QuickReplies.svelte";
 	import { draftFromMessage } from "#lib/model/messaging/messages.ts";
 	import { dismissOnBackGesture } from "#lib/platform/back-gesture-event.svelte.ts";
 	import { below } from "#lib/util/breakpoints.svelte.ts";
@@ -194,6 +195,14 @@
 >
 	{#if replyTo}
 		<ComposerReplyPreview message={replyTo} onCancel={onCancelReply} />
+	{/if}
+	{#if !disabled && !recording && textContent === ""}
+		<QuickReplies
+			onpick={(reply) => {
+				textContent = reply;
+				textInput?.focus();
+			}}
+		/>
 	{/if}
 	<div
 		id={statusId}

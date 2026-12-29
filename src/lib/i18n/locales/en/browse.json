@@ -298,5 +298,28 @@
 		"limit_one": "Limit of {{count}} per batch",
 		"limit_other": "Limit of {{count}} per batch",
 		"selected": "Selected"
+	},
+	"nimbo": {
+		"add": "Add",
+		"remove": "Remove",
+		"done": "Done",
+		"edit": "Edit",
+		"confirm": "Confirm",
+		"cancel": "Cancel",
+		"all": "All",
+		"new": "New",
+		"search": "Search by name",
+		"noResults": "No profiles match.",
+		"hiddenWords": "Hidden words",
+		"hiddenWordsHint": "Profiles with these words in the name are hidden.",
+		"quickReplies": "Quick replies",
+		"quickRepliesHint": "Tap a reply to put it in the message field.",
+		"enterPin": "Enter your PIN",
+		"newPin": "New PIN (4 to 8 digits)",
+		"repeatPin": "Repeat the PIN",
+		"removePin": "Enter your PIN to turn it off",
+		"wrongPin": "Wrong PIN.",
+		"pinMismatch": "The PINs don’t match.",
+		"wait": "Too many tries. Wait 30 seconds."
 	}
 }

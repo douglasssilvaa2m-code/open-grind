@@ -6,6 +6,7 @@
 	import ScrollToTopButton from "#lib/components/shared/ScrollToTopButton.svelte";
 	import { gridState } from "#lib/grid/grid-state.svelte.ts";
 	import { t } from "#lib/i18n/index.ts";
+	import GridSearch from "#lib/nimbo/GridSearch.svelte";
 	import { restoreScrollOnce } from "#lib/util/scroll-restore.svelte.ts";
 	import { revealedGridScrollTop, revealInGhostGrid } from "./grid-reveal";
 	import Grid from "./Grid.svelte";
@@ -79,6 +80,7 @@
 					data-refresh-content
 					class="@container/photo-grid min-h-overscrollable flex flex-col gap-4 px-4 pt-header-clear-17 pb-nav-clear"
 				>
+					<GridSearch />
 					<Grid bind:this={grid} {geohash} />
 				</div>
 			</div>

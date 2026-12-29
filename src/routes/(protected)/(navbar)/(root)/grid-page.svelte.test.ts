@@ -68,6 +68,7 @@ vi.mock("#lib/app-data/preferences.svelte.ts", () => ({
 	preferencesSnapshot: () => ({ geohash: "u33dbc" }),
 }));
 vi.mock("./top-bar/TopBar.svelte", () => ({ default: () => {} }));
+vi.mock("#lib/nimbo/GridSearch.svelte", () => ({ default: () => {} }));
 vi.mock("#lib/components/location-chooser/LocationEmpty.svelte", () => ({
 	default: () => {},
 }));

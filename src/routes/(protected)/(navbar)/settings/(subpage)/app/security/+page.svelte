@@ -1,20 +1,20 @@
 <script lang="ts">
 	import { page } from "$app/state";
 	import CaretRightIcon from "phosphor-svelte/lib/CaretRightIcon";
-	import { toast } from "svelte-sonner";
 
-	import ToastUnimplemented from "#lib/components/feedback/ToastUnimplemented.svelte";
 	import * as Item from "#lib/components/ui/item/index.ts";
 	import { t } from "#lib/i18n/index.ts";
+	import PinSetup from "#lib/nimbo/PinSetup.svelte";
 	import { disguiseAvailable } from "#lib/platform/disguise.svelte.ts";
 	import { RovingFocusState } from "#lib/util/roving-focus-state.svelte.ts";
-	import type { UnimplementedMessageKey } from "#lib/components/feedback/unimplemented.ts";
 
 	const rows = new RovingFocusState({
 		keys: () => (disguiseAvailable() ? ["discreetIcon", "pin"] : ["pin"]),
 		orientation: "both",
 		openerScope: page.url.pathname,
 	});
+
+	let settingPin = $state(false);
 </script>
 
 {#snippet rowContent({ title }: { title: string })}
@@ -26,33 +26,6 @@
 	<Item.Actions class="min-w-0">
 		<CaretRightIcon class="size-4 shrink-0" />
 	</Item.Actions>
-{/snippet}
-{#snippet item({
-	key,
-	title,
-	unimplemented,
-}: {
-	key: string;
-	title: string;
-	unimplemented: { message: UnimplementedMessageKey; issue: number };
-})}
-	<Item.Root variant="outline">
-		{#snippet child({ props })}
-			<a
-				href="#/"
-				{...props}
-				onclick={(event) => {
-					event.preventDefault();
-					toast(ToastUnimplemented, {
-						componentProps: unimplemented,
-					});
-				}}
-				{@attach rows.item(key)}
-			>
-				{@render rowContent({ title })}
-			</a>
-		{/snippet}
-	</Item.Root>
 {/snippet}
 <div class="contents" {@attach rows.container}>
 	{#if disguiseAvailable()}
@@ -70,9 +43,22 @@
 			{/snippet}
 		</Item.Root>
 	{/if}
-	{@render item({
-		key: "pin",
-		title: t("settings.app.pin.title"),
-		unimplemented: { message: "settings.app.pin.unimplemented", issue: 50 },
-	})}
+	<Item.Root variant="outline">
+		{#snippet child({ props })}
+			<a
+				href="#/"
+				{...props}
+				onclick={(event) => {
+					event.preventDefault();
+					settingPin = true;
+				}}
+				{@attach rows.item("pin")}
+			>
+				{@render rowContent({ title: t("settings.app.pin.title") })}
+			</a>
+		{/snippet}
+	</Item.Root>
 </div>
+{#if settingPin}
+	<PinSetup onclose={() => (settingPin = false)} />
+{/if}

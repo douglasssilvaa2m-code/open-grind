@@ -307,5 +307,28 @@
 		"limit_many": "Limite de {{count}} por vez",
 		"limit_other": "Limite de {{count}} por vez",
 		"selected": "Selecionado"
+	},
+	"nimbo": {
+		"add": "Adicionar",
+		"remove": "Remover",
+		"done": "Concluir",
+		"edit": "Editar",
+		"confirm": "Confirmar",
+		"cancel": "Cancelar",
+		"all": "Todos",
+		"new": "Novos",
+		"search": "Buscar por nome",
+		"noResults": "Nenhum perfil encontrado.",
+		"hiddenWords": "Palavras ocultas",
+		"hiddenWordsHint": "Perfis com estas palavras no nome ficam escondidos.",
+		"quickReplies": "Respostas rápidas",
+		"quickRepliesHint": "Toque em uma resposta para colocá-la no campo de mensagem.",
+		"enterPin": "Digite seu PIN",
+		"newPin": "Novo PIN (4 a 8 números)",
+		"repeatPin": "Repita o PIN",
+		"removePin": "Digite o PIN para desativar",
+		"wrongPin": "PIN incorreto.",
+		"pinMismatch": "Os PINs não são iguais.",
+		"wait": "Muitas tentativas. Aguarde 30 segundos."
 	}
 }

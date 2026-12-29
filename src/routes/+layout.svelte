@@ -20,6 +20,7 @@
 	import { hydrateBackdropCompositing } from "#lib/blur/compositing.svelte.ts";
 	import { applyBackdropBlurQuality } from "#lib/blur/quality.svelte.ts";
 	import { t } from "#lib/i18n/index.ts";
+	import PinLock from "#lib/nimbo/PinLock.svelte";
 	import { blockNativeMenu } from "#lib/platform/block-native-menu.ts";
 	import { blockZoom } from "#lib/platform/block-zoom.ts";
 	import { bindContextMenuKey } from "#lib/platform/context-menu-key.ts";
@@ -221,4 +222,5 @@
 	<CopyErrorConfirmAlert />
 	<GoogleHandoffConfirmAlert />
 	<EntitlementBypassAlert />
+	<PinLock />
 </IconContext>

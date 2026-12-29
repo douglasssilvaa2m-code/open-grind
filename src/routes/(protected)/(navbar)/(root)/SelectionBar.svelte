@@ -15,7 +15,7 @@
 		<div class="bg-card flex w-full flex-col gap-2 rounded-3xl border p-3 shadow-lg">
 			<p role="status" class="text-sm font-medium">
 				{#if selection.running}
-					{t("browse.select.progress", { done: selection.done, total: selection.total })}
+					{t("browse.select.progress", { done: String(selection.done), total: String(selection.total) })}
 				{:else if selection.failed}
 					{t("browse.select.failed")}
 				{:else if confirming}

@@ -8,6 +8,7 @@
 	import ApiErrorDisplay from "#lib/components/feedback/ApiErrorDisplay.svelte";
 	import PagingSentinel from "#lib/components/shared/PagingSentinel.svelte";
 	import { gridState } from "#lib/grid/grid-state.svelte.ts";
+	import { matchesNames, search } from "#lib/nimbo/store.svelte.ts";
 	import { t } from "#lib/i18n/index.ts";
 	import { visibleBand } from "#lib/platform/reveal-keyboard-focus.ts";
 	import {
@@ -35,23 +36,30 @@
 	let wrapper: HTMLElement | null = null;
 
 	const empty = $derived(gridState.profiles.length === 0);
+	const shown = $derived(
+		gridState.profiles.filter((profile) =>
+			matchesNames(
+				profile.type === "rendered" ? profile.displayName : undefined,
+			),
+		),
+	);
 	const placeholding = $derived(empty && gridState.loading);
-	const profileIds = $derived(gridState.profiles.map(({ id }) => id));
+	const profileIds = $derived(shown.map(({ id }) => id));
 	const pendingSkeletons = $derived(
 		gridState.paging.running ? PAGE_SKELETONS : 0,
 	);
 	const view = virtualGrid({
 		grid: () => gridElement,
-		count: () => gridState.profiles.length + pendingSkeletons,
+		count: () => shown.length + pendingSkeletons,
 	});
 	const visibleProfiles = $derived(
-		gridState.profiles.slice(view.startIndex, view.endIndex),
+		shown.slice(view.startIndex, view.endIndex),
 	);
 	const visibleSkeletons = $derived(
 		Math.max(
 			0,
 			view.endIndex -
-				Math.max(view.startIndex, gridState.profiles.length),
+				Math.max(view.startIndex, shown.length),
 		),
 	);
 	let columns = $state(lastColumns);
@@ -91,7 +99,7 @@
 			return -1;
 		return columns === null
 			? undefined
-			: Math.ceil(gridState.profiles.length / columns);
+			: Math.ceil(shown.length / columns);
 	});
 
 	function sitsInsideBand(key: RovingKey): boolean {
@@ -272,7 +280,13 @@
 				? t("browse.grid.errors.loadMoreFailed")
 				: ""}
 	</div>
-	{#if gridState.nextPage !== 0 && gridState.nextPage !== null}
+	{#if !empty && shown.length === 0}
+		<p class="text-muted-foreground p-6 text-center">
+			{t("browse.nimbo.noResults")}
+		</p>
+	{/if}
+	<!-- A search only looks at loaded profiles, so it never pages ahead. -->
+	{#if search.query.trim() === "" && gridState.nextPage !== 0 && gridState.nextPage !== null}
 		{#if gridState.paging.failure}
 			<ApiErrorDisplay
 				error={gridState.paging.failure}
